@@ -576,7 +576,7 @@ export const education = {
       "title": "Find international scholarship opportunities",
       "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
       "provider": "DAAD",
-      "logo": "www2.daad.de"
+      "logo": "daad.de"
     },
     {
       "module": "freelance",
@@ -611,7 +611,7 @@ export const education = {
       "title": "ORCID for researchers",
       "url": "https://info.orcid.org/researchers/",
       "provider": "ORCID",
-      "logo": "info.orcid.org"
+      "logo": "orcid.org"
     },
     {
       "module": "research",

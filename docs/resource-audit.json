@@ -45,12 +45,9 @@
     "programDetails": 13
   },
   "logos": {
-    "distinctDirectoryAndTutorialKeys": 33,
-    "local": 21,
+    "distinctKeys": 31,
+    "local": 23,
     "externalOrFallback": [
-      "linkedin.com",
-      "microsoft.com",
-      "aws.amazon.com",
       "openalex.org",
       "tech-blog",
       "daad.de",
@@ -58,8 +55,21 @@
       "zaka.ai",
       "semsec.org",
       "opensource.guide",
-      "www2.daad.de",
       "consumer.ftc.gov"
+    ],
+    "olderSimpleIconsAssets": [
+      {
+        "domain": "linkedin.com",
+        "ref": "11.0.0"
+      },
+      {
+        "domain": "microsoft.com",
+        "ref": "11.0.0"
+      },
+      {
+        "domain": "aws.amazon.com",
+        "ref": "11.0.0"
+      }
     ]
   }
 }
