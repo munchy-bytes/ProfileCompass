@@ -238,3 +238,11 @@ html[data-page-visible=no] #view.story-page .map-art *{animation-play-state:paus
 @keyframes route-visibility{0%,100%{opacity:0}4%,93%{opacity:1}}
 @keyframes route-stop{0%{opacity:0;transform:scale(.8)}3%{opacity:.8}10%,100%{opacity:0;transform:scale(1.22)}}
 @media print{#view.story-page .map-travel,#view.story-page .map-pulse{visibility:hidden!important}}
+
+/* Approved winding roadmap: six stationary, connected label capsules.
+   On small displays the chapter cards supply intermediate names, while all six numbers remain. */
+@media(max-width:480px){
+  #view.story-page .map-caption-intermediate{display:none}
+  #view.story-page .map-caption-endpoint text{font-size:15px}
+  #view.story-page .map-art [data-map-stop] text{font-size:20px}
+}
