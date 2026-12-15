@@ -4,6 +4,11 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.5.0 — Profile Builder
+- Local-only profile drafts, evidence CRUD, task-linked roadmap actions, graduation preparation and self-reported educational achievements.
+- Printable and text-exportable development record, plus unified JSON backup using the existing version-1 format with optional workspace data. Importing an older backup clears workspace entries after confirmation. Reset clears both.
+- No account, server, AI provider or public publication. Evidence and achievements are not independently verified. Up to 100 evidence items and 100 actions.
+
 ## v0.4.1 — Tide Compass
 Distinct teal light/dark palette, on-demand memorial flower dialog matching the writer programs website, and shared two-row community footer. The portrait and CV use existing community assets. No automatic memorial popup.
 

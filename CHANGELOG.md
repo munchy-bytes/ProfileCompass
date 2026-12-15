@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 — 2026-12-15
+- Added profile builder, evidence portfolio, actionable roadmap, private development report, graduation preparation and educational achievements.
+- Kept the Tide Compass theme and existing 69 task IDs; extended existing version-1 backups with optional workspace data.
+- Added workspace validation, safe link handling and regression tests.
+
 ## 0.4.1 — 2026-12-15
 - Introduced a distinctive teal/sea-green theme in both light and dark modes, including compass artwork and actions.
 - Reused the community memorial flower and on-demand tribute dialog; matched the shared footer layout.
