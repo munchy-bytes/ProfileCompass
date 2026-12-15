@@ -1,0 +1,36 @@
+# Profile Compass
+
+**Your journey goes beyond the degree.** A free, self-paced professional online presence companion for university students, recent graduates and early-career professionals, from Munchy Bytes.
+
+Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
+
+## v0.1.0
+- 12 learning modules, 49 tasks and a 24-question quick assessment
+- Stage- and field-sensitive action priorities, shared progress, four task states plus unanswered
+- Handbook, Lebanon community directory, sibling project links
+- Self-assessed progress, suggested 30-day plan, browser print/PDF, validated JSON import/export
+- Local storage, no account or API, system/light/dark theme, responsive and keyboard-friendly controls
+
+## Run locally
+```sh
+python -m http.server 8000
+```
+Open http://localhost:8000/. ES modules require HTTP rather than file://.
+
+## Publish
+Enable GitHub Pages in Settings → Pages → Deploy from a branch → main / (root). The intended URL is https://munchy-bytes.github.io/ProfileCompass/. No build step required.
+
+## Content & maintenance
+`assets/data.js` contains modules, task IDs, stage/field priorities and directory links. Preserve task IDs across releases so local backups remain usable. Community resources are discovery links, not promises of open applications. Lebanon sources reviewed December 15, 2026: GDG chapter directory, IEEE ComSoc directory, ZAKA official ambassador program, Semicolon official website and organizer announcement. The maintainer identifies older Developer Circles and standalone Beirut AI activity as paused; do not recommend them as active. Global resource URLs are reference links, not a live availability audit.
+
+`assets/model.js` contains pure assessment logic. Scores count completed=1, in progress=0.5, not started/unanswered=0; not applicable excluded, all excluded yields N/A. These are progress indicators, not validated employability metrics. The quick assessment covers foundation items only.
+
+Privacy: app state stays in local browser storage where available; users may export, import or reset. No analytics or personal data submission. External links and hosting have their own privacy practices.
+
+## Tests
+Run `node --test tests/model.test.mjs` (Node 22+). Browser smoke checklist: navigate all pages, change task status, reload, switch assessment mode, mark N/A, export/import/reset, print report, test mobile and keyboard controls.
+
+## Roadmap
+Recruiter-perspective simulations, additional field-specific tasks, richer examples and classroom activities, accessibility review, multilingual content and broader verified resource coverage. Contributions welcome; never include private student data.
+
+See the repository LICENSE.
