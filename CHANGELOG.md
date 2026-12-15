@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-15
+- Introduced a distinctive teal/sea-green theme in both light and dark modes, including compass artwork and actions.
+- Reused the community memorial flower and on-demand tribute dialog; matched the shared footer layout.
+
 ## 0.4.0 — 2026-12-15
 - Added searchable provider directory, consistent logos/favicons with fallback, official/original guides, profile templates, common mistakes and discipline-specific examples.
 - Expanded student benefits, scholarship and discount discovery; distinguished reviewed program details from unverified availability.

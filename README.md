@@ -4,6 +4,9 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.4.1 — Tide Compass
+Distinct teal light/dark palette, on-demand memorial flower dialog matching the writer programs website, and shared two-row community footer. The portrait and CV use existing community assets. No automatic memorial popup.
+
 ## v0.4.0 — resource and educational reference update
 - Searchable provider directory covering platforms, communities, blogs, funding, discounts and benefits. Provider icons use project artwork or site favicons with initials fallback; external icon hosts receive image requests, never assessment data.
 - Official/original tutorials linked from checklist and handbook, copyable templates, mistakes handbook and discipline examples.
