@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-15
+- Simplified landing, onboarding and mobile navigation.
+- Added resume logic, deep links, clearer task statuses, linked action plans, grouped Learning Lab and handbook search feedback.
+- Preserved core IDs and backup format; fixed skip link and invalid route handling.
+- Added resume/deep-link tests.
+
 ## 0.2.0 — 2026-12-15
 - Added learning lab, recruiter simulations, AI prompts, examples, quizzes, practical challenges, two optional specialist pathways, student benefits and classroom mode.
 - Preserved existing task IDs, backup version and core/quick scoring; specialist progress tracked separately.

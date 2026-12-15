@@ -4,6 +4,12 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.3.0 — guided experience
+- Streamlined first-visit landing, career preferences and assess/build/plan sequence.
+- Automatic resume from unanswered or unfinished milestones, deep links, browser back/forward navigation and compact mobile module navigation.
+- Status explanations, linked action plan, handbook deep links and search feedback, grouped Learning Lab.
+- Original task IDs and version-1 backup format retained. No accounts or new services.
+
 ## v0.2.0
 - Learning lab: 3 fictional recruiter cases, 10 copyable AI prompts, 6 interactive before/after examples, 8 scenario questions and 6 practical challenges.
 - Two optional specialist paths (10 GitHub and 10 academic/research tasks), stored in the same v1 backup format but scored separately from the core 49 tasks.
