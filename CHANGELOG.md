@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 — 2026-12-15
+- Aligned shared Munchy Bytes colors, typography, buttons, header, theme controls, footer and iconography. Kept compass identity and assessment data.
+
 ## 0.3.0 — 2026-12-15
 - Simplified landing, onboarding and mobile navigation.
 - Added resume logic, deep links, clearer task statuses, linked action plans, grouped Learning Lab and handbook search feedback.

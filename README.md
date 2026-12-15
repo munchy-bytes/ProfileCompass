@@ -4,6 +4,9 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.3.1 — Munchy Bytes design alignment
+Shared warm palette, icon navigation, theme controls, GitHub support ribbon, community footer and consistent buttons; local SVG icons, no external runtime dependencies.
+
 ## v0.3.0 — guided experience
 - Streamlined first-visit landing, career preferences and assess/build/plan sequence.
 - Automatic resume from unanswered or unfinished milestones, deep links, browser back/forward navigation and compact mobile module navigation.
