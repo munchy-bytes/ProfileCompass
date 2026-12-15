@@ -1,5 +1,5 @@
 import {syncChecklist,updateCheck} from './checklist.js';
-import {storyRoute,renderStory,updateStory,attachStory} from './story.js?v=100-story-motion';
+import {storyRoute,renderStory,updateStory,attachStory} from './story.js?v=100-story-motion2';
 import {memorialCard} from './memorial.js';
 import {workspacePage,workspaceRoutes,attachWorkspace} from './workspace.js';
 import {directoryPage,educationPage,handbookExtras,tutorialLinks,attachEducation} from './education.js';
