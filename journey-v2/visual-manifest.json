@@ -257,5 +257,6 @@
     "Slides 55–74, with slide 54 as transition. Historical Microsoft, TensorFlow, MongoDB, Redis, ArangoDB, Neo4j and Oracle visuals/campaigns are not offered as current free certification opportunities.",
     "Slides 75–85. Examples of Beirut AI community aid, bootcamps, volunteer listings, Meta Developer Circles and old freelance listings are historical. Current links use the existing directory; no new intake or live offer claim is made.",
     "Slides 86–92. The original personal-website screenshots remain private pending permissions. The final reflection deliberately revisits the search-yourself motif from slides 11 and 90."
-  ]
+  ],
+  "visualIntegration": "Native-resolution source images remain unchanged, arranged beside the existing chapter introductions. Historical UI examples are embedded inside their respective chapters rather than standalone sections. Six chapter heroes use original SVG illustrations with motion preference-controlled CSS animations. Contribution calendar is fictional and does not fetch GitHub activity."
 }

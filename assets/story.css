@@ -309,3 +309,86 @@ html[data-page-visible=no] #view.story-page .map-art *{animation-play-state:paus
 #view.story-page .lecture-fields>div{display:grid;gap:4px;padding:12px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
 @media(max-width:650px){#view.story-page .lecture-scene,#view.story-page .lecture-ui-grid{grid-template-columns:1fr}#view.story-page .lecture-visual-stage img{max-width:290px}#view.story-page .lecture-fields{grid-template-columns:1fr}}
 @media(max-width:390px){#view.story-page .lecture-ui-top{flex-wrap:wrap}#view.story-page .lecture-ui-pill{margin-left:0}#view.story-page .lecture-activity{gap:2px}}
+
+/* Visual storytelling: fold illustrations into the chapter's existing introduction. */
+#view.story-page .story-visual-intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);align-items:center;gap:clamp(18px,4vw,44px);margin:0 0 24px}
+#view.story-page .story-visual-intro>.story-intro{margin:0;max-width:none}
+#view.story-page .story-visual-intro .story-intro p+p{margin-top:9px}
+#view.story-page .story-inline-art{margin:0;position:relative;isolation:isolate;min-width:0;padding:12px 8px 14px}
+#view.story-page .story-inline-art::before{content:"";position:absolute;inset:4% 2% 2% 9%;border-radius:40% 60% 52% 48% / 54% 38% 62% 46%;background:var(--accentbg);transform:rotate(-7deg);z-index:-1}
+#view.story-page .story-inline-art img{display:block;width:100%;max-width:420px;height:auto;object-fit:contain;margin:auto;border-radius:12px;box-shadow:0 8px 24px #173f4020}
+#view.story-page .story-visual-intro.reverse{grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr)}
+#view.story-page .story-visual-intro.reverse>.story-intro{grid-column:2;grid-row:1}
+#view.story-page .story-visual-intro.reverse>.story-inline-art{grid-column:1;grid-row:1}
+#view.story-page .photo-teaching-scene{position:relative;isolation:isolate;margin:28px 0;padding:20px 0;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);gap:24px;align-items:center}
+#view.story-page .photo-teaching-copy h3{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 10px}
+#view.story-page .photo-teaching-copy p{margin:0;color:var(--muted)}
+#view.story-page .photo-teaching-scene .photo-choice-grid{margin:0;position:relative;isolation:isolate;gap:14px;padding:14px 8px}
+#view.story-page .photo-teaching-scene .photo-choice-grid::before{content:"";position:absolute;inset:0 5%;border-radius:42% 58% 40% 60% / 60% 42% 58% 40%;background:var(--accentbg);z-index:-1;transform:rotate(-6deg)}
+#view.story-page .photo-teaching-scene .photo-choice{background:transparent;border:0;box-shadow:none;overflow:visible;border-radius:0}
+#view.story-page .photo-teaching-scene .photo-choice-image{margin:0 0 6px;border-radius:10px;box-shadow:0 8px 23px #143b4030;aspect-ratio:16/9;transform:rotate(-3deg)}
+#view.story-page .photo-teaching-scene .photo-choice-portrait .photo-choice-image{transform:rotate(3deg) translateY(-5px)}
+#view.story-page .photo-teaching-scene .photo-choice-title{order:2;padding:5px 0;justify-content:center;gap:6px}
+#view.story-page .photo-teaching-scene .photo-choice-title h3{font-size:.87rem}
+#view.story-page .photo-teaching-scene .photo-status{flex-basis:24px;height:24px}
+#view.story-page .inline-teaching{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.4fr);gap:clamp(16px,3vw,28px);align-items:center;margin:22px 0 26px;padding:16px 0;position:relative}
+#view.story-page .inline-teaching-copy h3{font-size:clamp(1.25rem,2.2vw,1.65rem);margin:0 0 8px}
+#view.story-page .inline-teaching-copy p{margin:0;color:var(--muted)}
+#view.story-page .inline-teaching-visual{min-width:0;position:relative;isolation:isolate;padding:8px 0}
+#view.story-page .inline-teaching-visual::before{content:"";position:absolute;inset:2% 1% 2% 4%;background:var(--accentbg);border-radius:35% 65% 44% 56% / 58% 42% 58% 42%;transform:rotate(-4deg);z-index:-1}
+#view.story-page .inline-teaching .lecture-ui-window{height:auto;border-radius:13px;box-shadow:0 5px 16px #143b4016}
+#view.story-page .inline-teaching .lecture-ui-grid{gap:10px;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+#view.story-page .inline-teaching .lecture-ui-top{padding:10px 11px}
+#view.story-page .inline-teaching .lecture-ui-body,#view.story-page .inline-teaching .lecture-check-demo{padding:10px 12px}
+#view.story-page .inline-teaching .lecture-profile-banner{padding:13px 11px}
+#view.story-page .inline-teaching .lecture-check-demo li{font-size:.78rem;padding:3px 0;gap:6px}
+#view.story-page .inline-teaching .lecture-ui-line strong{font-size:.8rem}
+#view.story-page .contributions-teaching{grid-template-columns:minmax(0,.65fr) minmax(0,1.5fr)}
+/* GitHub-inspired contribution calendar: 26 weeks × 7 days, five intensity levels. */
+#view.story-page .github-activity{--gh-0:#ebedf0;--gh-1:#9be9a8;--gh-2:#40c463;--gh-3:#30a14e;--gh-4:#216e39;--gh-cell:clamp(8px,1vw,13px);--gh-gap:3px;margin:4px 0 14px;min-width:0}
+html[data-theme=dark] #view.story-page .github-activity{--gh-0:#161b22;--gh-1:#0e4429;--gh-2:#006d32;--gh-3:#26a641;--gh-4:#39d353}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) #view.story-page .github-activity{--gh-0:#161b22;--gh-1:#0e4429;--gh-2:#006d32;--gh-3:#26a641;--gh-4:#39d353}}
+#view.story-page .activity-scroll{overflow-x:auto;max-width:100%;padding:3px 2px 8px;scrollbar-width:thin}
+#view.story-page .activity-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#view.story-page .activity-inner{display:grid;grid-template-columns:32px max-content;grid-template-rows:auto auto;gap:5px 5px;width:max-content}
+#view.story-page .activity-months{grid-column:2;grid-row:1;display:grid;grid-template-columns:repeat(26,var(--gh-cell));gap:var(--gh-gap);font-size:.68rem;color:var(--muted)}
+#view.story-page .activity-months span{white-space:nowrap}
+#view.story-page .activity-days{grid-column:1;grid-row:2;display:grid;grid-template-rows:repeat(7,var(--gh-cell));gap:var(--gh-gap);font-size:.64rem;color:var(--muted);align-items:center}
+#view.story-page .github-activity .lecture-activity{grid-column:2;grid-row:2;display:grid;grid-template-columns:repeat(26,var(--gh-cell));grid-template-rows:repeat(7,var(--gh-cell));grid-auto-flow:column;gap:var(--gh-gap);margin:0;width:max-content}
+#view.story-page .github-activity .lecture-activity span,#view.story-page .activity-legend i{width:var(--gh-cell);height:var(--gh-cell);max-height:none;border:1px solid #8882;border-radius:2px;aspect-ratio:1;display:block;opacity:1;background:var(--gh-0)}
+#view.story-page .github-activity [data-level="1"]{background:var(--gh-1)}
+#view.story-page .github-activity [data-level="2"]{background:var(--gh-2)}
+#view.story-page .github-activity [data-level="3"]{background:var(--gh-3)}
+#view.story-page .github-activity [data-level="4"]{background:var(--gh-4)}
+#view.story-page .activity-legend{display:flex;justify-content:flex-end;align-items:center;gap:3px;font-size:.68rem;color:var(--muted);margin-top:3px}
+#view.story-page .activity-legend>span{margin-inline:3px}
+#view.story-page .github-activity .lecture-activity span:hover{outline:1px solid var(--ink);outline-offset:1px}
+@media(max-width:1000px){#view.story-page .inline-teaching,#view.story-page .contributions-teaching{grid-template-columns:1fr}#view.story-page .inline-teaching-visual{max-width:100%}}
+@media(max-width:760px){#view.story-page .story-visual-intro,#view.story-page .story-visual-intro.reverse,#view.story-page .photo-teaching-scene{grid-template-columns:1fr;gap:14px}#view.story-page .story-visual-intro.reverse>.story-intro{grid-column:1;grid-row:1}#view.story-page .story-visual-intro.reverse>.story-inline-art{grid-column:1;grid-row:2}#view.story-page .story-inline-art{max-width:400px;width:100%;margin-inline:auto}#view.story-page .photo-teaching-scene .photo-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 4px}#view.story-page .photo-teaching-scene .photo-choice-title h3{font-size:.77rem}}
+@media(max-width:480px){#view.story-page .inline-teaching .lecture-ui-grid{grid-template-columns:1fr}#view.story-page .photo-teaching-scene .photo-status{flex-basis:20px;height:20px;font-size:1rem}#view.story-page .photo-teaching-scene .photo-choice-title{gap:4px}}
+/* Six individual, vector-based hero animations. Transform only inner moving pieces, never text outside the illustrations. */
+#view.story-page .chapter-hero-art{min-width:0}
+#view.story-page .chapter-hero-art .chapter-art{width:100%;height:auto;display:block;overflow:hidden;border-radius:24px}
+#view.story-page .chapter-hero-art .art-float,#view.story-page .chapter-hero-art .art-breathe,#view.story-page .chapter-hero-art .art-assemble,#view.story-page .chapter-hero-art .art-search-lens,#view.story-page .chapter-hero-art .art-sparkle{transform-box:fill-box;transform-origin:center}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-float{animation:hero-float 5.8s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-breathe{animation:hero-breathe 5.2s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-sparkle{animation:hero-sparkle 4s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-flow{animation:hero-flow 7s linear infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-search-lens{animation:hero-search 7s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-fade{animation:hero-reveal 6s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-cell{animation:hero-cell 5.5s ease-in-out infinite;animation-delay:var(--art-delay,0s)}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-orbit{animation:hero-orbit 14s linear infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-assemble{animation:hero-assemble 6s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-late{animation-delay:-1.3s}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-later{animation-delay:-2.6s}
+html[data-motion-effective=on] #view.story-page .chapter-hero-art .art-last{animation-delay:-3.9s}
+html[data-page-visible=no] #view.story-page .chapter-hero-art *{animation-play-state:paused!important}
+@keyframes hero-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes hero-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes hero-sparkle{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes hero-flow{to{stroke-dashoffset:-90}}
+@keyframes hero-search{0%,100%{transform:translate(0,0)}35%{transform:translate(-26px,-18px)}65%{transform:translate(-10px,8px)}}
+@keyframes hero-reveal{0%,100%{opacity:1}35%{opacity:.45}65%{opacity:1}}
+@keyframes hero-cell{0%,100%{opacity:1}35%{opacity:.45}60%{opacity:1}}
+@keyframes hero-orbit{to{transform:rotate(360deg)}}
+@keyframes hero-assemble{0%,100%{transform:translateY(0);opacity:1}35%{transform:translateY(4px);opacity:.78}65%{transform:translateY(0);opacity:1}}
