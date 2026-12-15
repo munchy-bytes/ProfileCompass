@@ -1,5 +1,5 @@
 import {updateCheck} from './checklist.js';
-import {providerLogo} from './provider.js';
+import {providerLogo} from './provider.js?v=100-color';
 import {tutorialLinks} from './education.js';
 import {uiIcon} from './icons.js';
 import {labData as d} from './lab-data.js';

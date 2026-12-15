@@ -103,3 +103,29 @@ html:not([data-motion-effective=on]),html:not([data-motion-effective=on]) *,html
 @media(max-width:1000px){.resource-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.resource-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.directory-filter-head{align-items:start;flex-wrap:wrap;gap:9px}.directory-filters .resource-all-card{font-size:.77rem;padding:7px 10px}.directory-filters .resource-category-card{grid-template-columns:28px minmax(0,1fr) auto;gap:6px;padding:8px;min-height:62px}.resource-category-card .category-card-icon{width:28px;height:28px}.category-card-label{font-size:.75rem}.category-card-count{min-width:19px;font-size:.73rem;padding:5px 3px}.directory-search-row{gap:8px}}
 @media(max-width:420px){.directory-filters .resource-category-card{grid-template-columns:28px minmax(0,1fr);grid-template-rows:28px auto;min-height:76px;gap:4px 6px;align-content:start}.resource-category-card .category-card-count{grid-column:2;grid-row:1;justify-self:end}.resource-category-card .category-card-label{grid-column:1/-1;grid-row:2;line-height:1.22}.directory-search-row{flex-wrap:wrap}.directory-search-row>.field{flex-basis:100%}.directory-filters .directory-search-row button{min-height:38px}}
+
+/* Color is part of the directory's visual identity. Preserve recognizable brand marks. */
+.provider-logo{background:#fff}
+.provider-logo img{background:transparent}
+.provider-logo[data-provider="github.com"]{background:#e5eef9}
+.provider-logo[data-provider="medium.com"],.provider-logo[data-provider="tech-blog"]{background:#e2f2e9}
+.provider-logo[data-provider="notion.com"]{background:#f4ead6}
+.provider-logo[data-provider="freecodecamp.org"]{background:#eee7fa}
+.provider-logo[data-provider="jetbrains.com"]{background:#f9e7f0}
+.provider-logo[data-provider="autodesk.com"]{background:#dcefeb}
+.provider-logo[data-provider="gitlab.com"]{background:#fff0e4}
+.provider-logo[data-provider="stackoverflow.com"],.provider-logo[data-provider="stackoverflow.blog"]{background:#fff1e5}
+.provider-logo[data-provider="orcid.org"]{background:#f3f8e5}
+.provider-logo[data-provider="researchgate.net"]{background:#e3f7f4}
+.provider-logo[data-provider="linkedin.com"],.provider-logo[data-provider="scholar.google.com"],.provider-logo[data-provider="coursera.org"],.provider-logo[data-provider="semanticscholar.org"],.provider-logo[data-provider="behance.net"]{background:#edf5ff}
+.provider-logo[data-provider="kaggle.com"]{background:#e8f7ff}
+.provider-logo[data-provider="aws.amazon.com"]{background:#fff1e0}
+.provider-logo[data-provider="microsoft.com"],.provider-logo[data-provider="figma.com"]{background:#fff}
+.provider-logo .provider-fallback{color:#215a91}
+.resource-category-card .category-card-icon.tone-teal{color:var(--tone-teal);background:var(--tone-teal-bg)}
+.resource-category-card .category-card-icon.tone-blue{color:var(--tone-blue);background:var(--tone-blue-bg)}
+.resource-category-card .category-card-icon.tone-violet{color:var(--tone-violet);background:var(--tone-violet-bg)}
+.resource-category-card .category-card-icon.tone-amber{color:var(--tone-amber);background:var(--tone-amber-bg)}
+.resource-category-card .category-card-icon .ui-icon{stroke:currentColor;stroke-width:2}
+.resource-all-card .ui-icon{color:var(--accent)}
+.provider-logo:has(img:not([hidden])) .provider-fallback{visibility:hidden}

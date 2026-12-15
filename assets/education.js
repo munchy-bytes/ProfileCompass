@@ -1,5 +1,5 @@
 import {education as d} from './education-data.js';
-import {providerLogo} from './provider.js';
+import {providerLogo} from './provider.js?v=100-color';
 import {uiIcon} from './icons.js';
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const title=(k,h,p)=>'<div class="page-intro"><div class="eyebrow">'+k+'</div><h1>'+h+'</h1><p class="muted">'+p+'</p></div>';
