@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 — 2026-12-15
+- Added a permanent, responsive homepage memorial for Ahmad Traboulsi matching the certifications website, adapted to the Tide Compass theme.
+
 ## 0.5.0 — 2026-12-15
 - Added profile builder, evidence portfolio, actionable roadmap, private development report, graduation preparation and educational achievements.
 - Kept the Tide Compass theme and existing 69 task IDs; extended existing version-1 backups with optional workspace data.

@@ -10,6 +10,7 @@ try{
 for(const size of [{width:1440,height:900},{width:390,height:844}]){
  const context=await browser.newContext({viewport:size,colorScheme:'light'});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'#home');await page.locator('h1').waitFor();
+ assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);assert.equal(await page.locator('.memorial-card .memorial-links a').count(),4);assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
  await page.evaluate(()=>localStorage.setItem('profile-compass-v1',JSON.stringify({version:1,stage:'final',field:'data',answers:{'footprint-1':2}})));await page.reload();
  for(const route of ['home','start','journey?module=footprint','quick?module=footprint','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report']){
   await page.goto(base+'#'+route);await page.locator('h1').waitFor();await page.waitForTimeout(100);
