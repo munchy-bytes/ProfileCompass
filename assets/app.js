@@ -1,4 +1,4 @@
-import {storyRoute,renderStory,updateStory,attachStory} from './story.js';
+import {storyRoute,renderStory,updateStory,attachStory} from './story.js?v=100-map';
 import {memorialCard} from './memorial.js';
 import {workspacePage,workspaceRoutes,attachWorkspace} from './workspace.js';
 import {directoryPage,educationPage,handbookExtras,tutorialLinks,attachEducation} from './education.js';
