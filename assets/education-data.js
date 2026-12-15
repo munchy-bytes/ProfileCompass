@@ -419,7 +419,7 @@ export const education = {
       "sourceStatus": "Source located"
     },
     {
-      "name": "FreeDevCertifications",
+      "name": "Free Dev Certifications",
       "category": "Munchy Bytes projects",
       "url": "https://munchy-bytes.github.io/FreeDevCertifications/",
       "description": "Find free professional certifications and time-limited offers.",
@@ -430,7 +430,7 @@ export const education = {
       "sourceStatus": "Manual review needed"
     },
     {
-      "name": "CommunityWriterPrograms",
+      "name": "Community Writer Programs",
       "category": "Munchy Bytes projects",
       "url": "https://munchy-bytes.github.io/CommunityWriterPrograms/",
       "description": "Explore writing opportunities and the writer handbook.",

@@ -515,14 +515,14 @@ export const resources = [
   },
   {
     "group": "Munchy Bytes",
-    "title": "FreeDevCertifications",
+    "title": "Free Dev Certifications",
     "url": "https://munchy-bytes.github.io/FreeDevCertifications/",
     "desc": "Find free professional certifications and time-limited offers.",
     "status": "Community project"
   },
   {
     "group": "Munchy Bytes",
-    "title": "CommunityWriterPrograms",
+    "title": "Community Writer Programs",
     "url": "https://munchy-bytes.github.io/CommunityWriterPrograms/",
     "desc": "Explore writing opportunities and the writer handbook.",
     "status": "Community project"
