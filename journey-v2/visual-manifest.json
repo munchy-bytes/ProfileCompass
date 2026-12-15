@@ -195,7 +195,39 @@
       "status": "selected teaching illustration",
       "path": "assets/lecture/slide-75.webp",
       "gitBlob": "cc3447eda0316194e6656a6c9831e927be6b1ccf"
+    },
+    {
+      "id": "lecture-ui-profile",
+      "type": "Responsive HTML adaptation",
+      "source": "COMP414 slides 22–29",
+      "alt": "Fictional profile/contact and completeness illustration; historical screenshots adapted into native HTML",
+      "rights": "Original educational UI; no source screenshot republished",
+      "status": "illustrative"
+    },
+    {
+      "id": "lecture-ui-contributions",
+      "type": "Responsive HTML adaptation",
+      "source": "COMP414 slides 45",
+      "alt": "Fictional contribution activity and example actions; historical screenshot adapted into native HTML",
+      "rights": "Original educational UI; no source screenshot republished",
+      "status": "illustrative"
+    },
+    {
+      "id": "lecture-ui-funding",
+      "type": "Responsive HTML adaptation",
+      "source": "COMP414 slides 76–78",
+      "alt": "Fictional funding opportunity card; historical scholarship screenshots adapted into native HTML",
+      "rights": "Original educational UI; no source screenshot republished",
+      "status": "illustrative"
     }
   ],
-  "thirdParty": "Existing memorial assets and selected user-supplied teaching illustrations. Third-party rights not independently verified; no private profile screenshots or complete source deck republished."
+  "thirdParty": "Existing memorial assets and selected user-supplied teaching illustrations. Third-party rights not independently verified; no private profile screenshots or complete source deck republished.",
+  "chapterSourceNotes": [
+    "Adapted from COMP414 Extras — Building your online profile, slides 1–16. Existing professional identity tasks retain their original wording and IDs; some are developed further in chapter 2. The selected original presentation images are shown alongside original diagrams and fictional interface examples.",
+    "Slides 17–36. The two photographs from slides 20–21 reproduce the original photo-choice teaching example. Historical skill assessments and 2022 job listings remain teaching references, not current platform features or labor-market evidence.",
+    "Slides 37–54. ABJAD is named in the original case study (50–51); no original contributor photos, social posts, interface screenshot or historic reputation figures are republished.",
+    "Slides 55–74, with slide 54 as transition. Historical Microsoft, TensorFlow, MongoDB, Redis, ArangoDB, Neo4j and Oracle visuals/campaigns are not offered as current free certification opportunities.",
+    "Slides 75–85. Examples of Beirut AI community aid, bootcamps, volunteer listings, Meta Developer Circles and old freelance listings are historical. Current links use the existing directory; no new intake or live offer claim is made.",
+    "Slides 86–92. The original personal-website screenshots remain private pending permissions. The final reflection deliberately revisits the search-yourself motif from slides 11 and 90."
+  ]
 }

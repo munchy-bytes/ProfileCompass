@@ -9,3 +9,5 @@ Selected images extracted from the supplied COMP414 Extras - Building your onlin
 - slide-37.webp — Illustrated community with people working and learning together (240×160, Git blob 3b3a9b77806d27cb843f88e098599d879360a6f4).
 - slide-60.webp — Illustration of a certificate, graduation cap, trophy and books (240×126, Git blob 3a5c7c8f7ed19a2e76f38b6712517ef65beb2036).
 - slide-75.webp — Scholarship application form with a pen and notebooks (240×160, Git blob cc3447eda0316194e6656a6c9831e927be6b1ccf).
+
+The website presents the original photographs unchanged inside themed comparison cards. Other selected raster illustrations retain their original image content, with themed visual stages. Historical profile-completeness/contact, contribution activity and scholarship screenshots are adapted as fictional, responsive HTML examples. Source notes are recorded in the visual manifest rather than displayed below illustrations.
