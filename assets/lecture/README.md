@@ -1,8 +1,7 @@
 # Lecture visual sources
 
-Selected images extracted from the supplied COMP414 Extras - Building your online profile presentation and compressed as small WebP files. These are the actual source images, not generated substitutes. Source slide numbers appear in their filenames; slide 3 also appeared on slide 47 and slide 11 on slide 90. The two basketball photos are examples of image context, not endorsements. Original third-party photographer/illustrator credits and redistribution permissions have not been independently established. Review rights before public promotion. The complete source deck, private profiles and historical personal screenshots are not published.
+Selected images extracted from the supplied COMP414 Extras - Building your online profile presentation and compressed as small WebP files. These are the actual source images, not generated substitutes. Source slide numbers appear in their filenames; slide 11 also appeared on slide 90. The two basketball photos are examples of image context, not endorsements. Original third-party photographer/illustrator credits and redistribution permissions have not been independently established. Review rights before public promotion. The complete source deck, private profiles and historical personal screenshots are not published.
 
-- slide-03.webp — Yes, BUT… speech bubble from the original presentation (270×136, Git blob eb15f5c80344268b3bac833b75202f70c190eb92).
 - slide-11.webp — Google: Go Search Yourself, with a magnifying glass (270×135, Git blob 660667141a81d5353fc61dce8681698abe2bf089).
 - slide-12.webp — A person balancing professional and personal identities (257×180, Git blob aa0086543f71c02624c367ee909f14f4bae2570d).
 - slide-20.webp — Basketball player LeBron James in an expressive action shot during a game (270×152, Git blob 35bcc5fed764fdd9017366fdb7b0aa39afffac15).

@@ -127,16 +127,6 @@
       "status": "original project illustration or fictional example used in release"
     },
     {
-      "id": "lecture-slide-3",
-      "type": "source presentation image (compressed WebP)",
-      "source": "COMP414 Extras - Building your online profile.pptx, slide 3",
-      "alt": "Yes, BUT… speech bubble from the original presentation",
-      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
-      "status": "selected teaching illustration",
-      "path": "assets/lecture/slide-03.webp",
-      "gitBlob": "eb15f5c80344268b3bac833b75202f70c190eb92"
-    },
-    {
       "id": "lecture-slide-11",
       "type": "source presentation image (compressed WebP)",
       "source": "COMP414 Extras - Building your online profile.pptx, slide 11",
