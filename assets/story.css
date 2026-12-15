@@ -152,10 +152,8 @@
 #view.story-page .source-note{font-size:.78rem;color:var(--muted);margin:18px 0 0}
 @keyframes arrive{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @keyframes quietPulse{0%,100%{opacity:.78}50%{opacity:1}}
-@media(prefers-reduced-motion:no-preference){#view.story-page .hero,#view.story-page .chapter-hero{animation:arrive .45s ease-out both}
-#view.story-page .map-current{animation:quietPulse 2.5s ease-in-out 2}
-#view.story-page .studio-feedback,#view.story-page .reflection-feedback{animation:arrive .22s ease-out}
-}
+html[data-motion-effective=on] #view.story-page .hero,html[data-motion-effective=on] #view.story-page .chapter-hero{animation:arrive .45s ease-out both}
+html[data-motion-effective=on] #view.story-page .studio-feedback,html[data-motion-effective=on] #view.story-page .reflection-feedback{animation:arrive .22s ease-out}
 @media(max-width:1000px){#view.story-page .chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 #view.story-page .hero{gap:22px}
 #view.story-page .chapter-hero{gap:22px}
@@ -226,4 +224,17 @@
 #view.story-page .hero h1{max-width:none}#view.story-page .hero-art{max-width:490px}#view.story-page .map-art{width:100%;height:auto;display:block}#view.story-page .chapter-grid li{margin:0}#view.story-page .story-nav{width:auto;margin-left:0;order:initial}#view.story-page .choice{margin:0}#view.story-page .story-privacy{font-size:.82rem;color:var(--muted);margin:24px 0 0}#view.story-page .chapter-hero svg{width:100%;height:auto;display:block}#view.story-page .task h4{line-height:1.4}#view.story-page .save-note{min-width:0}#view.story-page .hero .primary{color:var(--action-ink);background:var(--action)}
 @media(max-width:760px){#view.story-page .hero-art{max-width:360px}#view.story-page .story-nav{width:100%}}
 @media(max-width:480px){#view.story-page .hero-art{max-width:260px}}
-@media(prefers-reduced-motion:reduce){#view.story-page *,#view.story-page *:before,#view.story-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Animated route: a single highlight travels across the existing path, with staggered rings at each stop. */
+#view.story-page .map-travel,#view.story-page .map-pulse{visibility:hidden}
+#view.story-page .map-trace,#view.story-page .map-trace-glow{stroke-dasharray:8 92;stroke-dashoffset:0}
+html[data-motion-effective=on] #view.story-page .map-travel,html[data-motion-effective=on] #view.story-page .map-pulse{visibility:visible}
+html[data-motion-effective=on] #view.story-page .map-travel{animation:route-visibility 12s linear infinite}
+html[data-motion-effective=on] #view.story-page .map-trace,html[data-motion-effective=on] #view.story-page .map-trace-glow{animation:route-travel 12s linear infinite}
+html[data-motion-effective=on] #view.story-page .map-pulse{transform-box:fill-box;transform-origin:center;animation:route-stop 12s ease-out infinite;animation-delay:var(--stop-delay,0s)}
+html[data-page-visible=no] #view.story-page .map-art *{animation-play-state:paused!important}
+@keyframes route-travel{from{stroke-dashoffset:8}to{stroke-dashoffset:-100}}
+@keyframes route-visibility{0%,100%{opacity:0}4%,93%{opacity:1}}
+@keyframes route-stop{0%{opacity:0;transform:scale(.8)}3%{opacity:.8}10%,100%{opacity:0;transform:scale(1.22)}}
+@media print{#view.story-page .map-travel,#view.story-page .map-pulse{visibility:hidden!important}}
