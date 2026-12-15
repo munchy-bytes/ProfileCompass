@@ -8,7 +8,7 @@ const tasks=[...modules.flatMap(m=>m.tasks.map(t=>({...t,module:m.title}))),...l
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const title=(h,p)=>'<div class="page-intro"><div class="eyebrow">Private development workspace</div><h1>'+h+'</h1><p class="muted">'+p+'</p></div>';
 const nav=[['workspace','Overview','home'],['builder','Profile builder','user'],['evidence','Evidence portfolio','folder'],['roadmap','Roadmap','route'],['graduation','Graduation pathway','cap'],['achievements','Achievements','award'],['development-report','Development report','book']];
-const menu=page=>page==='workspace'?'':'<p class="section-back no-print"><a href="#workspace">← My workspace</a></p>';
+const menu=()=>'';
 const note='<p class="status">Stored locally when browser storage is available. Do not enter passwords, identity documents, confidential coursework or private client data. <a href="#report">Export a backup.</a></p>';
 const option=(v,t,s)=>'<option value="'+e(v)+'"'+(v===s?' selected':'')+'>'+e(t)+'</option>';
 const opts=(a,s)=>a.map(x=>option(x,x,s)).join('');
