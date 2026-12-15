@@ -4,6 +4,12 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.4.0 — resource and educational reference update
+- Searchable provider directory covering platforms, communities, blogs, funding, discounts and benefits. Provider icons use project artwork or site favicons with initials fallback; external icon hosts receive image requests, never assessment data.
+- Official/original tutorials linked from checklist and handbook, copyable templates, mistakes handbook and discipline examples.
+- Program details carry review dates only where checked; reference-only links and application availability are explicitly qualified. No automatic scholarship or ambassador availability claims.
+- Link checker: `npm run check:links` reports unreachable/blocked links separately from confirmed 404/410 responses. Run locally or in CI; no automatic deletion of resources.
+
 ## v0.3.1 — Munchy Bytes design alignment
 Shared warm palette, icon navigation, theme controls, GitHub support ribbon, community footer and consistent buttons; local SVG icons, no external runtime dependencies.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 — 2026-12-15
+- Added searchable provider directory, consistent logos/favicons with fallback, official/original guides, profile templates, common mistakes and discipline-specific examples.
+- Expanded student benefits, scholarship and discount discovery; distinguished reviewed program details from unverified availability.
+- Added resource validation and link checking; preserved checklist IDs and backup format.
+
 ## 0.3.1 — 2026-12-15
 - Aligned shared Munchy Bytes colors, typography, buttons, header, theme controls, footer and iconography. Kept compass identity and assessment data.
 

@@ -426,6 +426,66 @@ export const labData = {
       "https://semsec.org/",
       "Lebanon cybersecurity community. Ask organizers about ambassador eligibility and current intake; open applications not verified.",
       "Ambassador"
+    ],
+    [
+      "Figma Education",
+      "https://www.figma.com/education/",
+      "Free Education plan subject to education verification. Official details reviewed 2026-12-15.",
+      "Student benefits"
+    ],
+    [
+      "Notion for Education",
+      "https://www.notion.com/help/notion-for-education",
+      "Education plans for eligible students and student organizations; verify current conditions. Official details reviewed 2026-12-15.",
+      "Student benefits"
+    ],
+    [
+      "Autodesk Education",
+      "https://www.autodesk.com/support/account/education/students-educators/overview",
+      "Eligible students can access educational software for one year; verify licensing and renewal. Official details reviewed 2026-12-15.",
+      "Student benefits"
+    ],
+    [
+      "JetBrains graduation discount",
+      "https://sales.jetbrains.com/hc/en-gb/articles/11564686450322-Are-there-any-special-offers-for-students-upon-graduation",
+      "Official 40% graduation discount for eligible student license holders purchasing a personal subscription; check terms. Official details reviewed 2026-12-15.",
+      "Discounts"
+    ],
+    [
+      "Coursera financial aid",
+      "https://www.coursera.support/s/article/learner-000001455?language=en_US",
+      "Financial aid for learners who cannot afford eligible paid content. Amount and availability vary; not automatically free. Official details reviewed 2026-12-15.",
+      "Scholarships & financial aid"
+    ],
+    [
+      "DAAD scholarship database",
+      "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+      "Discover funding for international students and researchers; confirm country, degree and deadlines per listing. Official details reviewed 2026-12-15.",
+      "Scholarships & financial aid"
+    ],
+    [
+      "Erasmus Mundus Joint Masters",
+      "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "Joint master’s programs with scholarships for selected applicants; check each consortium. Official details reviewed 2026-12-15.",
+      "Scholarships & financial aid"
+    ],
+    [
+      "GitHub Campus Experts",
+      "https://github.com/education/students/campus-expert",
+      "Campus technical community leadership and training; verify application dates and eligibility. Official details reviewed 2026-12-15.",
+      "Ambassadors & leadership"
+    ],
+    [
+      "Microsoft Student Ambassadors",
+      "https://learn.microsoft.com/en-us/training/student-hub/become-a-student-ambassador",
+      "Explore the official student ambassador pathway and current participation instructions. Official details reviewed 2026-12-15.",
+      "Ambassadors & leadership"
+    ],
+    [
+      "Google Developer Groups on Campus",
+      "https://developers.google.com/community/",
+      "Find campus communities and ask chapter organizers about leadership opportunities. Official details reviewed 2026-12-15.",
+      "Ambassadors & leadership"
     ]
   ]
 };

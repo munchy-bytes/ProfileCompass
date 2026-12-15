@@ -15,3 +15,8 @@ test('learning activities have valid correct answers',()=>{for(const c of labDat
 import {resumeIndex,moduleIndex} from '../assets/model.js';
 test('resume uses unanswered tasks, then incomplete tasks, and handles finished profiles',()=>{assert.equal(resumeIndex(modules,{}),0);const a=Object.fromEntries(modules[0].tasks.map(t=>[t.id,0]));assert.equal(resumeIndex(modules,a),1);const b=Object.fromEntries(all.map(t=>[t.id,2]));b[modules[3].tasks[0].id]=1;assert.equal(resumeIndex(modules,b),3);b[modules[3].tasks[0].id]=3;assert.equal(resumeIndex(modules,b),11)});
 test('deep links resolve valid module or safely resume',()=>{assert.equal(moduleIndex(modules,{},'module=portfolio'),modules.findIndex(m=>m.id==='portfolio'));assert.equal(moduleIndex(modules,{},'module=unknown'),0);const a=Object.fromEntries(modules[0].tasks.filter(t=>t.core).map(t=>[t.id,2]));assert.equal(resumeIndex(modules,a,true),1);assert.equal(resumeIndex(modules,a,false),0)});
+
+import {education} from '../assets/education-data.js';
+import {providerLogo} from '../assets/provider.js';
+test('every resource has a provider logo key and an HTTPS source',()=>{for(const r of education.items){assert.ok(r.logo);assert.ok(r.url.startsWith('https://'));assert.ok(providerLogo(r.name,r.url,r.logo).includes('provider-logo'));assert.ok(r.reviewed===null||/^\d{4}-\d{2}-\d{2}$/.test(r.reviewed))}});
+test('every general milestone has source guidance',()=>{for(const m of modules)assert.ok(education.tutorials.some(t=>t.module===m.id))});
