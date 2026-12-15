@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 — 2026-12-15
+- Consolidated the header, homepage, workspace and learning library around three main destinations.
+- Simplified onboarding, checklist controls and progress reports; retained all existing educational material and direct routes.
+- Standardized card columns, padding, borders, spacing, button alignment and restrained color-coded icons.
+- Preserved saved progress, memorial and unified community footer.
+
 ## 0.5.1 — 2026-12-15
 - Added a permanent, responsive homepage memorial for Ahmad Traboulsi matching the certifications website, adapted to the Tide Compass theme.
 

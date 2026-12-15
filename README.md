@@ -4,6 +4,9 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v1.0.0 — A simpler journey
+Three top-level destinations: My journey, My workspace, Learn & explore. One primary start action; optional quick mode, learning tools and specialist milestones remain accessible without crowding the main path. Consistent responsive card grid, themed icon accents and compact reference links. All previous routes, 77 tasks, local storage and backup formats retained. No new feature categories added.
+
 ## v0.5.1 — Homepage memorial
 Permanent homepage dedication to Ahmad Traboulsi, adapted from FreeDevCertifications with the original portrait, CV quotation and professional profile links. The on-demand flower tribute remains unchanged.
 

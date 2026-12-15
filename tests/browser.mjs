@@ -10,13 +10,13 @@ try{
 for(const size of [{width:1440,height:900},{width:390,height:844}]){
  const context=await browser.newContext({viewport:size,colorScheme:'light'});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'#home');await page.locator('h1').waitFor();
- assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);assert.equal(await page.locator('.memorial-card .memorial-links a').count(),4);assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
+ assert.equal(await page.locator('.top nav a').count(),3);assert.equal(await page.locator('.hero a.btn').count(),1);assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);assert.equal(await page.locator('.memorial-card .memorial-links a').count(),4);assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
  await page.evaluate(()=>localStorage.setItem('profile-compass-v1',JSON.stringify({version:1,stage:'final',field:'data',answers:{'footprint-1':2}})));await page.reload();
- for(const route of ['home','start','journey?module=footprint','quick?module=footprint','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report']){
+ for(const route of ['home','start','journey?module=footprint','quick?module=footprint','learn','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report','pathways','templates','benefits','classroom','about']){
   await page.goto(base+'#'+route);await page.locator('h1').waitFor();await page.waitForTimeout(100);
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
-  if(overflow)failures.push(size.width+' '+route+' horizontal overflow');
-  if(['home','workspace','builder','evidence','roadmap','resources','graduation','development-report'].includes(route)){
+  if(overflow)failures.push(size.width+' '+route+' horizontal overflow');if(['home','workspace','learn'].includes(route)&&size.width>=1000){const heights=await page.locator('.feature-grid>.feature-card').evaluateAll(ns=>ns.map(n=>n.getBoundingClientRect().height));if(Math.max(...heights)-Math.min(...heights)>2)failures.push(route+' inconsistent card heights');}
+  if(['home','start','learn','workspace','builder','evidence','roadmap','resources','graduation','development-report','report','lab','handbook'].includes(route)){
    await page.screenshot({path:'test-results/'+size.width+'-'+route.replace(/[^a-z0-9]/g,'-')+'.png',fullPage:true});
    const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();issues.push({width:size.width,route,violations:a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))});
   }
