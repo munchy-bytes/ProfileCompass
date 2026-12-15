@@ -4,14 +4,11 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
-## v2.0-beta.2 — The interactive learning journey
-The six-chapter storytelling edition is the default homepage. All 49 general tasks retain their original IDs, with the existing workspace, learning library, 20 specialist tasks, eight graduation tasks and backup format preserved. Original deck artwork is held pending permission review; original illustrations and fictional examples are used instead. The previous checklist remains at `#journey` and `#quick`. See [journey documentation](journey-v2/README.md).
+## v1.0.0 — The interactive learning journey
+The six-chapter storytelling edition is the root homepage. One shared header, footer, theme, application router and progress store connect the journey, workspace and learning library. All 49 general tasks, 20 specialist tasks, eight graduation tasks and version-1 backups remain compatible. The classic checklist is available in My workspace and at its original deep links. Original presentation images are not redistributed; original illustrations and fictional examples are used instead.
 
-## v1.0.1 — Final usability polish
-Consistent page headings, full-width onboarding, improved mobile navigation, balanced card groups, accessible status feedback, autosaved profile drafts, grouped task selectors, clearer empty states and safer backup/print interactions. Existing routes and data schema are unchanged.
-
-## v1.0.0 — A simpler journey
-Three top-level destinations: My journey, My workspace, Learn & explore. One primary start action; optional quick mode, learning tools and specialist milestones remain accessible without crowding the main path. Consistent responsive card grid, themed icon accents and compact reference links. All previous routes, 77 tasks, local storage and backup formats retained. No new feature categories added.
+## Pre-launch development history
+The following milestones describe the work leading to the first public release. Earlier internal preview labels were never announced as public releases.
 
 ## v0.5.1 — Homepage memorial
 Permanent homepage dedication to Ahmad Traboulsi, adapted from FreeDevCertifications with the original portrait, CV quotation and professional profile links. The on-demand flower tribute remains unchanged.

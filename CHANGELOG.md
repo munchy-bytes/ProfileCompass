@@ -1,23 +1,14 @@
 # Changelog
 
-## 2.0.0-beta.2 — 2026-12-15
-- Make the six-chapter illustrated storytelling journey the default homepage.
-- Integrate the original 49 general checklist tasks and retain the workspace, specialist learning routes, graduation pathway, reports and version-1 backups.
-- Include original visual examples, private reflection, reduced-motion support, and same-origin navigation between the journey and workspace.
-- Preserve the classic checklist and memorial; add storytelling browser coverage to main validation.
-
-## 1.0.1 — 2026-12-15
-- Refined all page headings, card alignment, responsive navigation, task controls, resource filtering and workspace empty states.
-- Added automatic local draft saving, grouped evidence/task selectors, non-disruptive roadmap status updates, and improved backup and print feedback.
-- Extended browser checks to more routes and viewport sizes, including dark mode.
-
-
 ## 1.0.0 — 2026-12-15
-- Consolidated the header, homepage, workspace and learning library around three main destinations.
-- Simplified onboarding, checklist controls and progress reports; retained all existing educational material and direct routes.
-- Standardized card columns, padding, borders, spacing, button alignment and restrained color-coded icons.
-- Preserved saved progress, memorial and unified community footer.
+- First public-ready release: the six-chapter storytelling experience lives at the root URL.
+- One shared navigation, footer, theme, route system and version-1 saved progress model.
+- All 77 tasks and legacy deep links retained; classic checklist accessible from the workspace.
+- Former journey-v2 URLs forward to the matching root route.
+- Original project illustrations and fictional examples replace unapproved deck artwork.
+- Main validation covers the story and existing application.
 
+## Pre-launch development history
 ## 0.5.1 — 2026-12-15
 - Added a permanent, responsive homepage memorial for Ahmad Traboulsi matching the certifications website, adapted to the Tide Compass theme.
 

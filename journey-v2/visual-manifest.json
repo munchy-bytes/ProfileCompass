@@ -1,5 +1,5 @@
 {
-  "version": "2.0-beta.2",
+  "version": "1.0.0",
   "source": "COMP414 Extras - Building your online profile.pptx",
   "slides": [
     1,
@@ -12,7 +12,7 @@
       "source": "Original artwork created for preview",
       "alt": "Six numbered destinations, first available",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "search-results",
@@ -20,7 +20,7 @@
       "source": "Inspired by slide 11; fictional search results",
       "alt": "Search window with three fictional results",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "footprint-connections",
@@ -28,7 +28,7 @@
       "source": "Inspired by slides 4–5",
       "alt": "Profiles, posts, projects and websites connected to online identity",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "objection",
@@ -36,7 +36,7 @@
       "source": "Recurring objection, slides 3 and 47",
       "alt": "Yes, but…",
       "rights": "Original design, generic phrase",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "visibility-studio",
@@ -44,7 +44,7 @@
       "source": "Slides 12–14",
       "alt": "Public visitor versus profile owner",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-2-illustration",
@@ -52,7 +52,7 @@
       "source": "Inspired by slides 17–36",
       "alt": "FIRST IMPRESSIONS original conceptual illustration",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-2-studio",
@@ -60,7 +60,7 @@
       "source": "Adapted from lecture topics in slides 17–36",
       "alt": "Same student. A clearer professional story.",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-3-illustration",
@@ -68,7 +68,7 @@
       "source": "Inspired by slides 37–54",
       "alt": "YOUR FIRST CONTRIBUTION original conceptual illustration",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-3-studio",
@@ -76,7 +76,7 @@
       "source": "Adapted from lecture topics in slides 37–54",
       "alt": "A README that helps the next beginner.",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-4-illustration",
@@ -84,7 +84,7 @@
       "source": "Inspired by slides 55–74",
       "alt": "KEEP LEARNING original conceptual illustration",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-4-studio",
@@ -92,7 +92,7 @@
       "source": "Adapted from lecture topics in slides 55–74",
       "alt": "One learning goal, different kinds of evidence.",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-5-illustration",
@@ -100,7 +100,7 @@
       "source": "Inspired by slides 75–85",
       "alt": "FIND OPPORTUNITIES original conceptual illustration",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-5-studio",
@@ -108,7 +108,7 @@
       "source": "Adapted from lecture topics in slides 75–85",
       "alt": "Three fictional opportunities. Three different checks.",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-6-illustration",
@@ -116,7 +116,7 @@
       "source": "Inspired by slides 86–92",
       "alt": "YOUR PROFESSIONAL STORY original conceptual illustration",
       "rights": "Original project illustration",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     },
     {
       "id": "chapter-6-studio",
@@ -124,7 +124,7 @@
       "source": "Adapted from lecture topics in slides 86–92",
       "alt": "From scattered links to a clear story.",
       "rights": "Original fictional example",
-      "status": "prototype"
+      "status": "original project illustration or fictional example used in release"
     }
   ],
   "thirdParty": "Existing stable memorial assets only; no raw deck images."
