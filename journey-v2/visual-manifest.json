@@ -1,9 +1,9 @@
 {
-  "version": "2.0-alpha.2",
+  "version": "2.0-beta.2",
   "source": "COMP414 Extras - Building your online profile.pptx",
   "slides": [
     1,
-    16
+    92
   ],
   "visuals": [
     {
@@ -43,6 +43,86 @@
       "type": "fictional HTML UI",
       "source": "Slides 12–14",
       "alt": "Public visitor versus profile owner",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-2-illustration",
+      "type": "original SVG",
+      "source": "Inspired by slides 17–36",
+      "alt": "FIRST IMPRESSIONS original conceptual illustration",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-2-studio",
+      "type": "fictional HTML UI",
+      "source": "Adapted from lecture topics in slides 17–36",
+      "alt": "Same student. A clearer professional story.",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-3-illustration",
+      "type": "original SVG",
+      "source": "Inspired by slides 37–54",
+      "alt": "YOUR FIRST CONTRIBUTION original conceptual illustration",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-3-studio",
+      "type": "fictional HTML UI",
+      "source": "Adapted from lecture topics in slides 37–54",
+      "alt": "A README that helps the next beginner.",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-4-illustration",
+      "type": "original SVG",
+      "source": "Inspired by slides 55–74",
+      "alt": "KEEP LEARNING original conceptual illustration",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-4-studio",
+      "type": "fictional HTML UI",
+      "source": "Adapted from lecture topics in slides 55–74",
+      "alt": "One learning goal, different kinds of evidence.",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-5-illustration",
+      "type": "original SVG",
+      "source": "Inspired by slides 75–85",
+      "alt": "FIND OPPORTUNITIES original conceptual illustration",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-5-studio",
+      "type": "fictional HTML UI",
+      "source": "Adapted from lecture topics in slides 75–85",
+      "alt": "Three fictional opportunities. Three different checks.",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-6-illustration",
+      "type": "original SVG",
+      "source": "Inspired by slides 86–92",
+      "alt": "YOUR PROFESSIONAL STORY original conceptual illustration",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "chapter-6-studio",
+      "type": "fictional HTML UI",
+      "source": "Adapted from lecture topics in slides 86–92",
+      "alt": "From scattered links to a clear story.",
       "rights": "Original fictional example",
       "status": "prototype"
     }
