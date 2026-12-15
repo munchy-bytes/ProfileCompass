@@ -11,3 +11,5 @@ Selected images extracted from the supplied COMP414 Extras - Building your onlin
 - slide-75.webp — Scholarship application form with a pen and notebooks (1000×667, 124346 bytes, Git blob adcaecc66345121fcacec2992523f7bf4abcbb45).
 
 The website presents the original photographs unchanged inside themed comparison cards. Other selected raster illustrations retain their original image content, with themed visual stages. Historical profile-completeness/contact, contribution activity and scholarship screenshots are adapted as fictional, responsive HTML examples. Source notes are recorded in the visual manifest rather than displayed below illustrations.
+
+Six additional user-supplied presentation illustrations (Helpful Tips, Take Your Time, HOW?, Reality vs LinkedIn, LinkedIn Effect, and University Learning) were encoded as native-dimension WebP at quality 92. No resizing or cropping was performed. See the visual manifest for dimensions and checksums. Original third-party ownership and redistribution permissions have not been independently established.
