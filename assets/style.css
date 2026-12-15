@@ -64,3 +64,12 @@ body{font-size:15px;line-height:1.65}main{padding-top:26px!important}.page-intro
 html:not([data-motion-effective=on]),html:not([data-motion-effective=on]) *,html:not([data-motion-effective=on]) *::before,html:not([data-motion-effective=on]) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(max-width:600px){.motion-setting>span{display:none}.motion-setting select{max-width:72px}.theme-controls{gap:4px}}
 @media(max-width:390px){.site-header .top>.brand{flex:1 1 auto;min-width:0}.site-header .top>.theme-controls{margin-left:auto;flex-shrink:0}.motion-setting select{height:38px}}
+
+/* Student checklists are simple native completion checkboxes. */
+.task:has(> .checklist-check),#view.story-page .task:has(> .checklist-check){display:grid;grid-template-columns:26px minmax(0,1fr);align-items:start;gap:10px 14px}
+.task:has(> .checklist-check)>div,#view.story-page .task:has(> .checklist-check)>div{grid-column:2;grid-row:1;min-width:0}
+.task>.checklist-check,#view.story-page .task>.checklist-check{grid-column:1;grid-row:1;width:21px;height:21px;min-width:21px;margin:3px 0 0;accent-color:var(--accent);cursor:pointer}
+.task>.checklist-check:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.task h3 label,.task h4 label{cursor:pointer;display:inline-block}
+.task .legacy-task-note{display:block;margin-top:5px;color:var(--muted);font-size:.74rem;line-height:1.35}
+.task[data-status="2"] h3,.task[data-status="2"] h4{color:var(--accent)}

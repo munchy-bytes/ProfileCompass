@@ -125,7 +125,87 @@
       "alt": "From scattered links to a clear story.",
       "rights": "Original fictional example",
       "status": "original project illustration or fictional example used in release"
+    },
+    {
+      "id": "lecture-slide-3",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 3",
+      "alt": "Yes, BUT… speech bubble from the original presentation",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-03.webp",
+      "gitBlob": "eb15f5c80344268b3bac833b75202f70c190eb92"
+    },
+    {
+      "id": "lecture-slide-11",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 11",
+      "alt": "Google: Go Search Yourself, with a magnifying glass",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-11.webp",
+      "gitBlob": "660667141a81d5353fc61dce8681698abe2bf089"
+    },
+    {
+      "id": "lecture-slide-12",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 12",
+      "alt": "A person balancing professional and personal identities",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-12.webp",
+      "gitBlob": "aa0086543f71c02624c367ee909f14f4bae2570d"
+    },
+    {
+      "id": "lecture-slide-20",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 20",
+      "alt": "Basketball player LeBron James in an expressive action shot during a game",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-20.webp",
+      "gitBlob": "35bcc5fed764fdd9017366fdb7b0aa39afffac15"
+    },
+    {
+      "id": "lecture-slide-21",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 21",
+      "alt": "LeBron James posed against a dark background in a basketball jersey",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-21.webp",
+      "gitBlob": "d2c1d2c4011ff56ade7f9ec809d3ba9fe22dde5b"
+    },
+    {
+      "id": "lecture-slide-37",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 37",
+      "alt": "Illustrated community with people working and learning together",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-37.webp",
+      "gitBlob": "3b3a9b77806d27cb843f88e098599d879360a6f4"
+    },
+    {
+      "id": "lecture-slide-60",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 60",
+      "alt": "Illustration of a certificate, graduation cap, trophy and books",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-60.webp",
+      "gitBlob": "3a5c7c8f7ed19a2e76f38b6712517ef65beb2036"
+    },
+    {
+      "id": "lecture-slide-75",
+      "type": "source presentation image (compressed WebP)",
+      "source": "COMP414 Extras - Building your online profile.pptx, slide 75",
+      "alt": "Scholarship application form with a pen and notebooks",
+      "rights": "Source deck supplied by owner; third-party copyright/credit not independently verified",
+      "status": "selected teaching illustration",
+      "path": "assets/lecture/slide-75.webp",
+      "gitBlob": "cc3447eda0316194e6656a6c9831e927be6b1ccf"
     }
   ],
-  "thirdParty": "Existing stable memorial assets only; no raw deck images."
+  "thirdParty": "Existing memorial assets and selected user-supplied teaching illustrations. Third-party rights not independently verified; no private profile screenshots or complete source deck republished."
 }

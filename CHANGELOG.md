@@ -5,7 +5,8 @@
 - One shared navigation, footer, theme, route system and version-1 saved progress model.
 - All 77 tasks and legacy deep links retained; classic checklist accessible from the workspace.
 - Former journey-v2 URLs forward to the matching root route.
-- Original project illustrations and fictional examples replace unapproved deck artwork.
+- Restore selected images from the supplied lecture including the two professional-photo examples, personal/professional balance, search-yourself graphic, community, credentials and scholarship illustrations; retain fictional examples and original diagrams.
+- Simplify all 77 general, specialist and graduation checklist tasks to native checkboxes without resetting earlier progress.
 - Main validation covers the story and existing application.
 
 ## Pre-launch development history
