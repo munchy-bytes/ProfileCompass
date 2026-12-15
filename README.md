@@ -4,6 +4,12 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v0.2.0
+- Learning lab: 3 fictional recruiter cases, 10 copyable AI prompts, 6 interactive before/after examples, 8 scenario questions and 6 practical challenges.
+- Two optional specialist paths (10 GitHub and 10 academic/research tasks), stored in the same v1 backup format but scored separately from the core 49 tasks.
+- Classroom mode: 30/60/90-minute lesson plans, 10-point formative rubric and printable reflection worksheet.
+- Seven student benefit and community/ambassador listings, with provider links and eligibility caveats. Reviewed 2026-12-15. No central tracking; quiz, challenge and worksheet responses are temporary.
+
 ## v0.1.0
 - 12 learning modules, 49 tasks and a 24-question quick assessment
 - Stage- and field-sensitive action priorities, shared progress, four task states plus unanswered
