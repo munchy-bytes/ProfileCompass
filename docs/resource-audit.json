@@ -1,0 +1,65 @@
+{
+  "checked": "2026-12-15",
+  "scope": "All directory entries reviewed for source identity, not guaranteed current intake; some pages blocked or script-dependent. Brand assets use local SVG where available; domain favicons and initials remain fallbacks.",
+  "directory": {
+    "total": 46,
+    "sourceLocated": 37,
+    "manualReview": [
+      {
+        "name": "Kaggle",
+        "url": "https://www.kaggle.com/"
+      },
+      {
+        "name": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      },
+      {
+        "name": "Semantic Scholar",
+        "url": "https://www.semanticscholar.org/"
+      },
+      {
+        "name": "Behance",
+        "url": "https://www.behance.net/"
+      },
+      {
+        "name": "Coursera financial aid",
+        "url": "https://www.coursera.support/s/article/learner-000001455?language=en_US"
+      },
+      {
+        "name": "ZAKA Ambassadors Program",
+        "url": "https://platform.zaka.ai/programs/6ac49ddf6e781da9a14a9e41"
+      },
+      {
+        "name": "FreeDevCertifications",
+        "url": "https://munchy-bytes.github.io/FreeDevCertifications/"
+      },
+      {
+        "name": "CommunityWriterPrograms",
+        "url": "https://munchy-bytes.github.io/CommunityWriterPrograms/"
+      },
+      {
+        "name": "Kaggle Learn",
+        "url": "https://www.kaggle.com/learn"
+      }
+    ],
+    "programDetails": 13
+  },
+  "logos": {
+    "distinctDirectoryAndTutorialKeys": 33,
+    "local": 21,
+    "externalOrFallback": [
+      "linkedin.com",
+      "microsoft.com",
+      "aws.amazon.com",
+      "openalex.org",
+      "tech-blog",
+      "daad.de",
+      "developers.google.com",
+      "zaka.ai",
+      "semsec.org",
+      "opensource.guide",
+      "www2.daad.de",
+      "consumer.ftc.gov"
+    ]
+  }
+}

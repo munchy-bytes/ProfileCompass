@@ -16,7 +16,7 @@ const select=(obj,cur)=>Object.entries(obj).map(([v,l])=>option(v,l,cur)).join('
 const meter=n=>'<div class="meter" aria-hidden="true"><span style="width:'+(n??0)+'%"></span></div>';
 const pct=m=>m.percent===null?'N/A':m.percent+'%';
 const scoreText=m=>m.done+' complete · '+m.partial+' in progress · '+m.excluded+' not applicable · '+(m.total+m.excluded-m.answered)+' unanswered';
-const save=()=>{storageOK=write(key,JSON.stringify(state));};
+const save=()=>{storageOK=write(key,JSON.stringify(state));return storageOK;};
 const link=(url,title)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+' ↗</a>';
 const intro=(k,h,p)=>'<div class="eyebrow">'+k+'</div><h1>'+h+'</h1><p class="muted">'+p+'</p>';
 const route=()=>location.hash.slice(1).split('?')[0]||'home';

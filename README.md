@@ -63,3 +63,5 @@ Run `node --test tests/model.test.mjs` (Node 22+). Browser smoke checklist: navi
 Recruiter-perspective simulations, additional field-specific tasks, richer examples and classroom activities, accessibility review, multilingual content and broader verified resource coverage. Contributions welcome; never include private student data.
 
 See the repository LICENSE.
+### v0.5 resource and browser checks
+The dated resource audit is in `docs/resource-audit.json`. Source access and program eligibility are distinct. The validation workflow runs Node tests, desktop/mobile Chromium smoke tests, axe accessibility checks and link checks. Browser screenshots and accessibility results are uploaded as workflow artifacts; test failures must be reviewed before a stable release.

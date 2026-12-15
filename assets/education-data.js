@@ -7,7 +7,9 @@ export const education = {
       "description": "Professional identity and networking. Review visibility settings.",
       "audience": "All fields",
       "logo": "linkedin.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitHub",
@@ -16,7 +18,9 @@ export const education = {
       "description": "Showcase permitted work and collaborate through repositories.",
       "audience": "Software, data, IT",
       "logo": "github.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitLab",
@@ -25,7 +29,9 @@ export const education = {
       "description": "Alternative Git hosting and collaboration environment.",
       "audience": "Software, IT",
       "logo": "gitlab.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Kaggle",
@@ -34,7 +40,9 @@ export const education = {
       "description": "Practice data and AI through notebooks, datasets and competitions.",
       "audience": "Data & AI",
       "logo": "kaggle.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "freeCodeCamp",
@@ -43,7 +51,9 @@ export const education = {
       "description": "Coding practice and free educational material.",
       "audience": "Software, data",
       "logo": "freecodecamp.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Microsoft Learn",
@@ -52,7 +62,9 @@ export const education = {
       "description": "Technical training and product documentation.",
       "audience": "Data, cloud, IT",
       "logo": "microsoft.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "AWS Educate",
@@ -61,7 +73,9 @@ export const education = {
       "description": "Free self-paced cloud and AI learning and hands-on resources. Check registration terms.",
       "audience": "Cloud, IT",
       "logo": "aws.amazon.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "ORCID",
@@ -70,7 +84,9 @@ export const education = {
       "description": "Persistent researcher identity and record management.",
       "audience": "Research",
       "logo": "orcid.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Google Scholar",
@@ -79,7 +95,9 @@ export const education = {
       "description": "Scholarly search and author profiles when relevant.",
       "audience": "Research",
       "logo": "scholar.google.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "Semantic Scholar",
@@ -88,7 +106,9 @@ export const education = {
       "description": "Discover papers and review author identity.",
       "audience": "Research",
       "logo": "semanticscholar.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "OpenAlex",
@@ -97,7 +117,9 @@ export const education = {
       "description": "Explore scholarly metadata and author disambiguation.",
       "audience": "Research",
       "logo": "openalex.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "ResearchGate",
@@ -106,7 +128,9 @@ export const education = {
       "description": "Optional scholarly networking; respect publisher rights.",
       "audience": "Research",
       "logo": "researchgate.net",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Behance",
@@ -115,7 +139,9 @@ export const education = {
       "description": "Showcase permitted design work with context and credit.",
       "audience": "Design",
       "logo": "behance.net",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "Medium",
@@ -124,7 +150,9 @@ export const education = {
       "description": "Publish tutorials and learning reflections; check publication terms.",
       "audience": "All fields",
       "logo": "medium.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Tech Blog · Munchy Bytes",
@@ -133,7 +161,9 @@ export const education = {
       "description": "Technical tutorials and practitioner knowledge sharing.",
       "audience": "Technology",
       "logo": "tech-blog",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Stack Overflow Blog",
@@ -142,7 +172,9 @@ export const education = {
       "description": "Read technical and developer community perspectives.",
       "audience": "Software, IT",
       "logo": "stackoverflow.blog",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "freeCodeCamp News",
@@ -151,7 +183,9 @@ export const education = {
       "description": "Read tutorials and study clear technical writing.",
       "audience": "Technology",
       "logo": "freecodecamp.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitHub Blog",
@@ -160,7 +194,9 @@ export const education = {
       "description": "Explore development practices and product updates.",
       "audience": "Software",
       "logo": "github.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -169,7 +205,9 @@ export const education = {
       "description": "Verified student access to developer tools and partner offers; terms vary by offer.",
       "audience": "Students",
       "logo": "github.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Azure for Students",
@@ -178,7 +216,9 @@ export const education = {
       "description": "$100 credit for eligible students to use within 12 months; verify eligibility, limits and billing conditions.",
       "audience": "Students, cloud",
       "logo": "microsoft.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "JetBrains Student Pack",
@@ -187,7 +227,9 @@ export const education = {
       "description": "Free educational IDE licenses for eligible students; non-commercial educational use only.",
       "audience": "Students",
       "logo": "jetbrains.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Figma Education",
@@ -196,7 +238,9 @@ export const education = {
       "description": "Free Education plan subject to education verification.",
       "audience": "Students, design",
       "logo": "figma.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Notion for Education",
@@ -205,7 +249,9 @@ export const education = {
       "description": "Education plans for eligible students and student organizations; verify current conditions.",
       "audience": "Students",
       "logo": "notion.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Autodesk Education",
@@ -214,7 +260,9 @@ export const education = {
       "description": "Eligible students can access educational software for one year; verify licensing and renewal.",
       "audience": "Students, design",
       "logo": "autodesk.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "JetBrains graduation discount",
@@ -223,16 +271,20 @@ export const education = {
       "description": "Official 40% graduation discount for eligible student license holders purchasing a personal subscription; check terms.",
       "audience": "Graduates",
       "logo": "jetbrains.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Coursera financial aid",
       "category": "Scholarships & financial aid",
       "url": "https://www.coursera.support/s/article/learner-000001455?language=en_US",
-      "description": "Financial aid for learners who cannot afford eligible paid content. Amount and availability vary; not automatically free.",
+      "description": "Financial aid may be available for eligible courses; support page could not be read during the latest review. Check current terms directly.",
       "audience": "Students, graduates",
       "logo": "coursera.org",
-      "reviewed": "2026-12-15"
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "DAAD scholarship database",
@@ -241,7 +293,9 @@ export const education = {
       "description": "Discover funding for international students and researchers; confirm country, degree and deadlines per listing.",
       "audience": "Students, researchers",
       "logo": "daad.de",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Erasmus Mundus Joint Masters",
@@ -250,7 +304,9 @@ export const education = {
       "description": "Joint master’s programs with scholarships for selected applicants; check each consortium.",
       "audience": "Graduates",
       "logo": "ec.europa.eu",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitHub Campus Experts",
@@ -259,7 +315,9 @@ export const education = {
       "description": "Campus technical community leadership and training; verify application dates and eligibility.",
       "audience": "Students",
       "logo": "github.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Microsoft Student Ambassadors",
@@ -268,7 +326,9 @@ export const education = {
       "description": "Explore the official student ambassador pathway and current participation instructions.",
       "audience": "Students",
       "logo": "microsoft.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Google Developer Groups on Campus",
@@ -277,16 +337,20 @@ export const education = {
       "description": "Find campus communities and ask chapter organizers about leadership opportunities.",
       "audience": "Students",
       "logo": "developers.google.com",
-      "reviewed": "2026-12-15"
+      "reviewed": "2026-12-15",
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "ZAKA Ambassadors Program",
       "category": "Ambassadors & leadership",
       "url": "https://platform.zaka.ai/programs/6ac49ddf6e781da9a14a9e41",
-      "description": "AI community and ambassador initiative. Intake not confirmed.",
+      "description": "Official program title located; program details and current intake require confirmation.",
       "audience": "Students, AI",
       "logo": "zaka.ai",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "Semicolon Security",
@@ -295,7 +359,9 @@ export const education = {
       "description": "Lebanese cybersecurity community; ask about current ambassador intake.",
       "audience": "Students, cybersecurity",
       "logo": "semsec.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Google Developer Groups — Coast Lebanon",
@@ -304,16 +370,20 @@ export const education = {
       "description": "Local developer events and networking; check upcoming events.",
       "audience": "Explore as relevant",
       "logo": "developers.google.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Google Developer Groups — North Lebanon",
       "category": "Lebanon communities",
       "url": "https://gdg.community.dev/gdg-north-lebanon/",
-      "description": "Regional developer community; check event listings.",
+      "description": "Official chapter lists an October 2026 DevFest and no upcoming events at review time; check the event directory.",
       "audience": "Explore as relevant",
       "logo": "developers.google.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GDG on Campus",
@@ -322,7 +392,9 @@ export const education = {
       "description": "Search for your university; campus chapters are listed on the official directory.",
       "audience": "Explore as relevant",
       "logo": "developers.google.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "IEEE student branches",
@@ -331,16 +403,20 @@ export const education = {
       "description": "Find Lebanon chapters and student branches; ask your university about membership, eligibility and fees.",
       "audience": "Explore as relevant",
       "logo": "ieee.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Semicolon ambassador announcement",
       "category": "Lebanon communities",
       "url": "https://www.linkedin.com/posts/academy-semicolon_cybersecurity-lebanon-ethicalhacking-activity-7272662497357090816-HJ2p",
-      "description": "Organizer announcement documenting the ambassador initiative; not a current application form.",
+      "description": "Historical organizer announcement documenting the initiative; not proof of open applications.",
       "audience": "Explore as relevant",
       "logo": "semsec.org",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "FreeDevCertifications",
@@ -349,7 +425,9 @@ export const education = {
       "description": "Find free professional certifications and time-limited offers.",
       "audience": "Explore as relevant",
       "logo": "munchy-bytes",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "CommunityWriterPrograms",
@@ -358,7 +436,9 @@ export const education = {
       "description": "Explore writing opportunities and the writer handbook.",
       "audience": "Explore as relevant",
       "logo": "munchy-bytes",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "LinkedIn Help",
@@ -367,7 +447,9 @@ export const education = {
       "description": "Profile, privacy and networking guidance.",
       "audience": "Explore as relevant",
       "logo": "linkedin.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "GitHub Skills",
@@ -376,7 +458,9 @@ export const education = {
       "description": "Practice GitHub workflows.",
       "audience": "Explore as relevant",
       "logo": "github.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Open Source Guides",
@@ -385,7 +469,9 @@ export const education = {
       "description": "Learn how to make a useful open-source contribution.",
       "audience": "Explore as relevant",
       "logo": "opensource.guide",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Stack Overflow Help Center",
@@ -394,7 +480,9 @@ export const education = {
       "description": "Community rules and how to ask and answer questions.",
       "audience": "Explore as relevant",
       "logo": "stackoverflow.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Kaggle Learn",
@@ -403,7 +491,9 @@ export const education = {
       "description": "Optional practice for data and AI learners.",
       "audience": "Explore as relevant",
       "logo": "kaggle.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Manual review needed"
     },
     {
       "name": "GitHub Pages",
@@ -412,7 +502,9 @@ export const education = {
       "description": "Host a simple project or portfolio website.",
       "audience": "Explore as relevant",
       "logo": "github.com",
-      "reviewed": null
+      "reviewed": null,
+      "sourceChecked": "2026-12-15",
+      "sourceStatus": "Source located"
     }
   ],
   "tutorials": [
