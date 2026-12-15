@@ -1,0 +1,51 @@
+{
+  "version": "2.0-alpha.2",
+  "source": "COMP414 Extras - Building your online profile.pptx",
+  "slides": [
+    1,
+    16
+  ],
+  "visuals": [
+    {
+      "id": "journey-map",
+      "type": "original SVG",
+      "source": "Original artwork created for preview",
+      "alt": "Six numbered destinations, first available",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "search-results",
+      "type": "original SVG",
+      "source": "Inspired by slide 11; fictional search results",
+      "alt": "Search window with three fictional results",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "footprint-connections",
+      "type": "original SVG",
+      "source": "Inspired by slides 4–5",
+      "alt": "Profiles, posts, projects and websites connected to online identity",
+      "rights": "Original project illustration",
+      "status": "prototype"
+    },
+    {
+      "id": "objection",
+      "type": "CSS original typography",
+      "source": "Recurring objection, slides 3 and 47",
+      "alt": "Yes, but…",
+      "rights": "Original design, generic phrase",
+      "status": "prototype"
+    },
+    {
+      "id": "visibility-studio",
+      "type": "fictional HTML UI",
+      "source": "Slides 12–14",
+      "alt": "Public visitor versus profile owner",
+      "rights": "Original fictional example",
+      "status": "prototype"
+    }
+  ],
+  "thirdParty": "Existing stable memorial assets only; no raw deck images."
+}
