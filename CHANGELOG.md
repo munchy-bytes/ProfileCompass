@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0-beta.2 — 2026-12-15
+- Make the six-chapter illustrated storytelling journey the default homepage.
+- Integrate the original 49 general checklist tasks and retain the workspace, specialist learning routes, graduation pathway, reports and version-1 backups.
+- Include original visual examples, private reflection, reduced-motion support, and same-origin navigation between the journey and workspace.
+- Preserve the classic checklist and memorial; add storytelling browser coverage to main validation.
+
 ## 1.0.1 — 2026-12-15
 - Refined all page headings, card alignment, responsive navigation, task controls, resource filtering and workspace empty states.
 - Added automatic local draft saving, grouped evidence/task selectors, non-disruptive roadmap status updates, and improved backup and print feedback.

@@ -4,6 +4,9 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v2.0-beta.2 — The interactive learning journey
+The six-chapter storytelling edition is the default homepage. All 49 general tasks retain their original IDs, with the existing workspace, learning library, 20 specialist tasks, eight graduation tasks and backup format preserved. Original deck artwork is held pending permission review; original illustrations and fictional examples are used instead. The previous checklist remains at `#journey` and `#quick`. See [journey documentation](journey-v2/README.md).
+
 ## v1.0.1 — Final usability polish
 Consistent page headings, full-width onboarding, improved mobile navigation, balanced card groups, accessible status feedback, autosaved profile drafts, grouped task selectors, clearer empty states and safer backup/print interactions. Existing routes and data schema are unchanged.
 
