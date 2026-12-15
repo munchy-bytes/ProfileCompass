@@ -247,6 +247,18 @@
       "alt": "Fictional funding opportunity card; historical scholarship screenshots adapted into native HTML",
       "rights": "Original educational UI; no source screenshot republished",
       "status": "illustrative"
+    },
+    {
+      "id": "alex-professional-portrait",
+      "type": "AI-generated fictional portrait",
+      "source": "Original generated image for Profile Compass",
+      "alt": "Alex, fictional student",
+      "path": "assets/alex-profile.webp",
+      "width": 480,
+      "height": 480,
+      "bytes": 22098,
+      "gitBlob": "6272bf9425e7dbe5cde83aa902a55d1646ed5181",
+      "rights": "Generated for this educational project; not a photograph of an identified real student"
     }
   ],
   "thirdParty": "Existing memorial assets and selected user-supplied teaching illustrations. Third-party rights not independently verified; no private profile screenshots or complete source deck republished.",

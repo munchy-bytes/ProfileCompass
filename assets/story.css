@@ -392,3 +392,64 @@ html[data-page-visible=no] #view.story-page .chapter-hero-art *{animation-play-s
 @keyframes hero-cell{0%,100%{opacity:1}35%{opacity:.45}60%{opacity:1}}
 @keyframes hero-orbit{to{transform:rotate(360deg)}}
 @keyframes hero-assemble{0%,100%{transform:translateY(0);opacity:1}35%{transform:translateY(4px);opacity:.78}65%{transform:translateY(0);opacity:1}}
+
+/* A consistent fictional student portrait; actual profile examples use the same local asset. */
+#view.story-page .alex-portrait{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+#view.story-page .fiction-avatar,#view.story-page .lecture-avatar{overflow:hidden;flex-shrink:0}
+#view.story-page .alex-example-banner{padding:14px 18px;gap:12px}
+#view.story-page .alex-example-banner .fiction-avatar{width:50px;height:50px}
+#view.story-page .speech-bubble strong{font-weight:950;letter-spacing:-.045em;font-size:1.1em}
+#view.story-page .identity-node,#view.story-page .identity-halo{transform-box:fill-box;transform-origin:center}
+html[data-motion-effective=on] #view.story-page .identity-flow{animation:identity-flow 3.5s linear infinite}
+html[data-motion-effective=on] #view.story-page .identity-halo{animation:identity-pulse 4s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .identity-node{animation:identity-float 4s ease-in-out infinite}
+html[data-motion-effective=on] #view.story-page .identity-node-2{animation-delay:-1s}
+html[data-motion-effective=on] #view.story-page .identity-node-3{animation-delay:-2s}
+html[data-motion-effective=on] #view.story-page .identity-node-4{animation-delay:-3s}
+html[data-page-visible=no] #view.story-page .identity-graph *{animation-play-state:paused!important}
+@keyframes identity-flow{to{stroke-dashoffset:-44}}
+@keyframes identity-pulse{0%,100%{transform:scale(.98);opacity:.23}50%{transform:scale(1.13);opacity:.42}}
+@keyframes identity-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+/* Prominent chapter resource guide, always visible and before the checklist. */
+#view.story-page .guidance-section{--guide-bg:#e5eefb;--guide-ink:#183c65;--guide-line:#b8d0ef;--guide-icon:#245b95;background:var(--guide-bg);color:var(--guide-ink);border:1px solid var(--guide-line);border-left:5px solid var(--guide-icon);border-radius:18px;padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+html[data-theme=dark] #view.story-page .guidance-section{--guide-bg:#233c54;--guide-ink:#e6f1ff;--guide-line:#426386;--guide-icon:#b5d8ff}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) #view.story-page .guidance-section{--guide-bg:#233c54;--guide-ink:#e6f1ff;--guide-line:#426386;--guide-icon:#b5d8ff}}
+#view.story-page .guidance-heading{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+#view.story-page .guidance-book{display:grid;place-items:center;width:48px;height:48px;flex:none;border-radius:13px;background:var(--paper);color:var(--guide-icon)}
+#view.story-page .guidance-book svg{width:27px;height:27px}
+#view.story-page .guidance-heading h2{font-size:clamp(1.25rem,2.5vw,1.7rem);margin:0 0 4px;color:inherit}
+#view.story-page .guidance-heading p{font-size:.87rem;margin:0;color:inherit}
+#view.story-page .guidance-list{display:grid;gap:0;list-style:none;margin:0;padding:0}
+#view.story-page .guidance-list li{display:flex;gap:10px;align-items:baseline;padding:10px 0;margin:0;border-top:1px solid var(--guide-line)}
+#view.story-page .guidance-link-icon{display:grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--paper);color:var(--guide-icon);font-weight:800;flex:none}
+#view.story-page .guidance-list li>div{display:flex;align-items:baseline;gap:5px 10px;flex-wrap:wrap;min-width:0}
+#view.story-page .guidance-list a{color:var(--guide-ink);font-weight:750;min-height:0;display:inline;overflow-wrap:anywhere}
+#view.story-page .guidance-description{font-size:.84rem;color:var(--guide-ink);line-height:1.5}
+/* Meaningful colors and explicit status labels in before/after examples. */
+#view.story-page .practice-bad{--practice-color:#9c2833;--practice-bg:#fbe8e8;--practice-border:#e3b1b6}
+#view.story-page .practice-good{--practice-color:#246341;--practice-bg:#e3f3e8;--practice-border:#a6d1b5}
+html[data-theme=dark] #view.story-page .practice-bad{--practice-color:#ffc3c8;--practice-bg:#472c36;--practice-border:#8b515b}
+html[data-theme=dark] #view.story-page .practice-good{--practice-color:#b3ebc6;--practice-bg:#21483a;--practice-border:#4c8a68}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) #view.story-page .practice-bad{--practice-color:#ffc3c8;--practice-bg:#472c36;--practice-border:#8b515b}html:not([data-theme=light]) #view.story-page .practice-good{--practice-color:#b3ebc6;--practice-bg:#21483a;--practice-border:#4c8a68}}
+#view.story-page .practice-indicator{display:flex;align-items:center;gap:7px;grid-column:1/-1;font-size:.84rem;font-weight:750;color:var(--practice-color);padding:7px 11px;border-radius:8px;background:var(--practice-bg)}
+#view.story-page .practice-indicator span{font-size:1.2rem;line-height:1}
+#view.story-page .scene-grid.practice-bad .info-card,#view.story-page .scene-grid.practice-good .info-card{background:var(--practice-bg);border-color:var(--practice-border);border-left:3px solid var(--practice-color)}
+#view.story-page .scene-grid.practice-bad .visibility,#view.story-page .scene-grid.practice-good .visibility{color:var(--practice-color)}
+#view.story-page .scene-grid.practice-bad .info-card p,#view.story-page .scene-grid.practice-good .info-card p{color:var(--ink)}
+#view.story-page [data-scene-toggle$="-before"][aria-pressed=true]{background:var(--practice-bg,#fbe8e8);color:#9c2833;border-color:#b65a62}
+#view.story-page [data-scene-toggle$="-after"][aria-pressed=true]{background:#e3f3e8;color:#246341;border-color:#4f926b}
+/* Chapter three: more deliberate visual hierarchy, distinct colored contribution steps. */
+#view.story-page [data-chapter-view="3"] .benefit-trio .benefit:nth-child(1){background:var(--tone-teal-bg);border-color:var(--tone-teal)}
+#view.story-page [data-chapter-view="3"] .benefit-trio .benefit:nth-child(2){background:var(--tone-blue-bg);border-color:var(--tone-blue)}
+#view.story-page [data-chapter-view="3"] .benefit-trio .benefit:nth-child(3){background:var(--tone-amber-bg);border-color:var(--tone-amber)}
+#view.story-page [data-chapter-view="3"] .benefit .tone{background:var(--paper)}
+#view.story-page [data-chapter-view="3"] .contribution-steps{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;margin:22px 0}
+#view.story-page .contribution-steps>div{display:grid;gap:5px;align-self:stretch;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);min-width:0}
+#view.story-page .contribution-steps>div:nth-of-type(1){border-top:4px solid var(--tone-violet)}
+#view.story-page .contribution-steps>div:nth-of-type(2){border-top:4px solid var(--tone-blue)}
+#view.story-page .contribution-steps>div:nth-of-type(3){border-top:4px solid var(--tone-teal)}
+#view.story-page .contribution-step-icon{width:26px;height:26px;display:grid;place-items:center;background:var(--accentbg);color:var(--accent);border-radius:50%;font-weight:800;font-size:.85rem}
+#view.story-page .contribution-steps strong{font-size:.88rem;line-height:1.3}
+#view.story-page .contribution-steps small{font-size:.75rem;line-height:1.4}
+#view.story-page .contribution-arrow{color:var(--accent);font-weight:800}
+@media(max-width:620px){#view.story-page [data-chapter-view="3"] .contribution-steps{grid-template-columns:1fr}#view.story-page .contribution-arrow{justify-self:center;transform:rotate(90deg)}#view.story-page .guidance-list li>div{display:block}#view.story-page .guidance-description{display:block;margin-top:4px}}

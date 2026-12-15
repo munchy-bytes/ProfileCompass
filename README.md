@@ -74,3 +74,5 @@ Recruiter-perspective simulations, additional field-specific tasks, richer examp
 See the repository LICENSE.
 ### v0.5 resource and browser checks
 The dated resource audit is in `docs/resource-audit.json`. Source access and program eligibility are distinct. The validation workflow runs Node tests, desktop/mobile Chromium smoke tests, axe accessibility checks and link checks. Browser screenshots and accessibility results are uploaded as workflow artifacts; test failures must be reviewed before a stable release.
+
+Chapter guidance is prominently placed before the action checklist; Alex's examples use a consistent generated fictional portrait and clearly labeled good-practice / needs-improvement colors.
