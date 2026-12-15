@@ -4,6 +4,9 @@
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original slides are not redistributed. The material is adapted and extended with new guidance.
 
+## v1.0.1 — Final usability polish
+Consistent page headings, full-width onboarding, improved mobile navigation, balanced card groups, accessible status feedback, autosaved profile drafts, grouped task selectors, clearer empty states and safer backup/print interactions. Existing routes and data schema are unchanged.
+
 ## v1.0.0 — A simpler journey
 Three top-level destinations: My journey, My workspace, Learn & explore. One primary start action; optional quick mode, learning tools and specialist milestones remain accessible without crowding the main path. Consistent responsive card grid, themed icon accents and compact reference links. All previous routes, 77 tasks, local storage and backup formats retained. No new feature categories added.
 

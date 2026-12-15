@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 2026-12-15
+- Refined all page headings, card alignment, responsive navigation, task controls, resource filtering and workspace empty states.
+- Added automatic local draft saving, grouped evidence/task selectors, non-disruptive roadmap status updates, and improved backup and print feedback.
+- Extended browser checks to more routes and viewport sizes, including dark mode.
+
+
 ## 1.0.0 — 2026-12-15
 - Consolidated the header, homepage, workspace and learning library around three main destinations.
 - Simplified onboarding, checklist controls and progress reports; retained all existing educational material and direct routes.

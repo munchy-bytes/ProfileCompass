@@ -7,12 +7,12 @@ const browser=await chromium.launch({headless:true});
 await mkdir('test-results',{recursive:true});
 const issues=[],failures=[];
 try{
-for(const size of [{width:1440,height:900},{width:390,height:844}]){
+for(const size of [{width:1440,height:900},{width:768,height:1024},{width:390,height:844},{width:320,height:740}]){
  const context=await browser.newContext({viewport:size,colorScheme:'light'});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'#home');await page.locator('h1').waitFor();
  assert.equal(await page.locator('.top nav a').count(),3);assert.equal(await page.locator('.hero a.btn').count(),1);assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);assert.equal(await page.locator('.memorial-card .memorial-links a').count(),4);assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
  await page.evaluate(()=>localStorage.setItem('profile-compass-v1',JSON.stringify({version:1,stage:'final',field:'data',answers:{'footprint-1':2}})));await page.reload();
- for(const route of ['home','start','journey?module=footprint','quick?module=footprint','learn','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report','pathways','templates','benefits','classroom','about']){
+ for(const route of ['home','start','journey?module=footprint','quick?module=footprint','learn','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report','pathways','pathways?github','pathways?research','templates','benefits','classroom','recruiter','prompts','examples','quiz','challenges','tutorials','mistakes','disciplines','about']){
   await page.goto(base+'#'+route);await page.locator('h1').waitFor();await page.waitForTimeout(100);
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
   if(overflow)failures.push(size.width+' '+route+' horizontal overflow');
@@ -22,13 +22,13 @@ for(const size of [{width:1440,height:900},{width:390,height:844}]){
    const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();issues.push({width:size.width,route,violations:a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))});
   }
  }
- await page.goto(base+'#builder');await page.locator('#profile-headline').fill('Final-year data student');await page.locator('#profile-bio').fill('Learning SQL through course projects.');await page.getByRole('button',{name:'Save profile draft'}).click();await page.reload();assert.equal(await page.locator('#profile-headline').inputValue(),'Final-year data student');
+ await page.goto(base+'#builder');await page.locator('#profile-headline').fill('Final-year data student');await page.locator('#profile-bio').fill('Learning SQL through course projects.');await page.reload();assert.equal(await page.locator('#profile-headline').inputValue(),'Final-year data student');
  await page.goto(base+'#evidence');await page.locator('#evidence-title').fill('Dashboard project');await page.locator('#evidence-task').selectOption({index:1});await page.locator('#evidence-note').fill('Documented cleaning decisions');await page.getByRole('button',{name:'Save evidence'}).click();await page.getByRole('heading',{name:'Dashboard project'}).waitFor();
- await page.goto(base+'#roadmap');await page.locator('#action-title').fill('Review CV');await page.locator('#action-due').fill('2026-12-31');await page.getByRole('button',{name:'Save action'}).click();await page.locator('[data-action-status]').selectOption('Completed');
+ await page.goto(base+'#roadmap');await page.locator('#action-title').fill('Review CV');await page.locator('#action-due').fill('2026-12-31');await page.getByRole('button',{name:'Save action'}).click();await page.locator('[data-action-status]').selectOption('Completed');assert.match(await page.locator('#action-count').innerText(),/1 \/ 1 complete/);
  await page.goto(base+'#graduation');await page.locator('[data-graduation="goals"]').selectOption('2');await page.reload();assert.equal(await page.locator('[data-graduation="goals"]').inputValue(),'2');
  await page.goto(base+'#development-report');assert.match(await page.locator('#development-print').innerText(),/Dashboard project/);assert.match(await page.locator('#development-print').innerText(),/Review CV/);assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('profile-compass-v1')).answers['footprint-1']),2);
  await page.locator('#memorial-tribute-open').click();assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),true);await page.keyboard.press('Escape');assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
- await page.locator('#theme-toggle').click();await page.goto(base+'#workspace');await page.screenshot({path:'test-results/'+size.width+'-dark-workspace.png',fullPage:true});
+ await page.locator('#theme-toggle').click();for(const route of ['home','workspace','journey?module=footprint','resources']){await page.goto(base+'#'+route);await page.locator('h1').waitFor();await page.waitForTimeout(100);if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2))failures.push(size.width+' dark '+route+' horizontal overflow');const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();issues.push({width:size.width,route:'dark '+route,violations:a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))});}await page.screenshot({path:'test-results/'+size.width+'-dark-resources.png',fullPage:true});
  if(errors.length)failures.push(...errors.map(e=>size.width+' '+e));await context.close();
 }
 }finally{await browser.close();const {writeFile}=await import('node:fs/promises');await writeFile('test-results/accessibility.json',JSON.stringify({issues,failures},null,2));console.log(JSON.stringify({issues,failures},null,2))}
