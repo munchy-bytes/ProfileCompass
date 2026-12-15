@@ -1,0 +1,1485 @@
+{
+  "source": "COMP414 Extras - Building your online profile.pptx",
+  "reviewDate": "2026-12-15",
+  "sourceSlideCount": 92,
+  "picturePlacements": 118,
+  "distinctImageFilesBySHA256": 114,
+  "publicReleaseApprovedAssets": 0,
+  "duplicateGroups": [
+    [
+      "S03-01",
+      "S47-01"
+    ],
+    [
+      "S11-01",
+      "S90-01"
+    ],
+    [
+      "S71-02",
+      "S72-01",
+      "S73-01"
+    ]
+  ],
+  "dispositions": {
+    "R": "Recreate as original artwork or fictional example; no copying unlicensed art",
+    "O": "Use current approved brand asset or text label; verify trademark guidance",
+    "H": "Historical example; replace for current guidance, reuse only with permission and explicit date/context",
+    "P": "Hold: personal information, identifiable people, screenshot or third-party rights; obtain permission or use fictional substitute",
+    "C": "Candidate author-owned example; confirm consent, date and rights before publishing",
+    "V": "Inspect source/visibility and rights; omit until identified"
+  },
+  "counts": {
+    "R": 41,
+    "O": 21,
+    "H": 35,
+    "P": 18,
+    "C": 1,
+    "V": 2
+  },
+  "chapters": [
+    {
+      "id": "footprint",
+      "title": "What does the internet know about you?",
+      "from": 1,
+      "to": 16,
+      "modules": [
+        "footprint",
+        "identity"
+      ],
+      "hook": "Search yourself from the perspective of someone meeting you for the first time.",
+      "interaction": "Private search reflection; no names, emails or search results collected.",
+      "visuals": "Original search-window illustration, personal/professional visibility diagram and recurring Yes, but… bubble.",
+      "action": "Review privacy, discoverability and identity.",
+      "slideCount": 16,
+      "visualCount": 20
+    },
+    {
+      "id": "impression",
+      "title": "Make a memorable first impression",
+      "from": 17,
+      "to": 36,
+      "modules": [
+        "linkedin",
+        "network"
+      ],
+      "hook": "What impression does this profile communicate?",
+      "interaction": "Fictional photo-context and profile comparison with constructive explanations.",
+      "visuals": "Recreated profile, email and URL examples; annotated mock LinkedIn sections.",
+      "action": "Improve headline, skills, visible experience, networking and recommendations.",
+      "slideCount": 20,
+      "visualCount": 25
+    },
+    {
+      "id": "contribute",
+      "title": "You don't need to be an expert to contribute",
+      "from": 37,
+      "to": 54,
+      "modules": [
+        "opensource",
+        "portfolio"
+      ],
+      "hook": "Yes, but I am new!",
+      "interaction": "Choose a first contribution; compare a confusing README and a clearer version.",
+      "visuals": "Contribution journey diagram; ABJAD case pending consent; approved marks.",
+      "action": "Document a small project and identify an appropriate contribution.",
+      "slideCount": 18,
+      "visualCount": 19
+    },
+    {
+      "id": "learning",
+      "title": "Your learning doesn't end in the classroom",
+      "from": 55,
+      "to": 74,
+      "modules": [
+        "writing",
+        "learning"
+      ],
+      "hook": "Can writing and continuous learning open doors?",
+      "interaction": "Match goals to writing, courses or certifications; distinguish credentials from attendance.",
+      "visuals": "Writing journey, credential taxonomy, contextualized historical examples.",
+      "action": "Create a writing or learning goal; link to Munchy Bytes directories.",
+      "slideCount": 20,
+      "visualCount": 35
+    },
+    {
+      "id": "opportunities",
+      "title": "Create your own opportunities",
+      "from": 75,
+      "to": 85,
+      "modules": [
+        "communities",
+        "opportunities",
+        "freelance"
+      ],
+      "hook": "What can you do before your first full-time job?",
+      "interaction": "Evaluate fictional offers using eligibility, fit and safety.",
+      "visuals": "Community opportunity map, fictional offers, historical Beirut AI context.",
+      "action": "Find one relevant opportunity and verify original requirements.",
+      "slideCount": 11,
+      "visualCount": 13
+    },
+    {
+      "id": "website",
+      "title": "Bring your professional story together",
+      "from": 86,
+      "to": 92,
+      "modules": [
+        "website"
+      ],
+      "hook": "What would someone learn from your online presence today?",
+      "interaction": "Compare fictional personal websites and revisit the private search exercise.",
+      "visuals": "Annotated fictional portfolio; recurring search motif.",
+      "action": "Review portfolio, set maintenance date, and open existing workspace or report.",
+      "slideCount": 7,
+      "visualCount": 6
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "chapter": "footprint",
+      "topic": "Opening question: how to build an online profile?",
+      "visuals": [
+        {
+          "id": "S01-01",
+          "type": "R",
+          "description": "Profile-builder illustration",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S01-02",
+          "type": "V",
+          "description": "Second title-slide image, appears blank in thumbnail",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "chapter": "footprint",
+      "topic": "Fact about better job opportunities: frame as potential rather than guarantee",
+      "visuals": []
+    },
+    {
+      "slide": 3,
+      "chapter": "footprint",
+      "topic": "Recurring objection: Yes, BUT…",
+      "visuals": [
+        {
+          "id": "S03-01",
+          "type": "R",
+          "description": "Speech bubble, recurring motif",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "chapter": "footprint",
+      "topic": "What is an online profile?",
+      "visuals": [
+        {
+          "id": "S04-01",
+          "type": "R",
+          "description": "Thinking-statue photo",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "chapter": "footprint",
+      "topic": "Definition and examples of online identity",
+      "visuals": [
+        {
+          "id": "S05-01",
+          "type": "R",
+          "description": "Profile illustration",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S05-02",
+          "type": "O",
+          "description": "YouTube mark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S05-03",
+          "type": "O",
+          "description": "LinkedIn mark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S05-04",
+          "type": "O",
+          "description": "Blogger mark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S05-05",
+          "type": "V",
+          "description": "Other social-platform icon",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "chapter": "footprint",
+      "topic": "Online presence may help or hinder work search",
+      "visuals": [
+        {
+          "id": "S06-01",
+          "type": "R",
+          "description": "Job-search illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "chapter": "footprint",
+      "topic": "Showcase achievements, skills and experience",
+      "visuals": [
+        {
+          "id": "S07-01",
+          "type": "R",
+          "description": "Steps toward a goal",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "chapter": "footprint",
+      "topic": "Develop reputation and access to opportunities",
+      "visuals": [
+        {
+          "id": "S08-01",
+          "type": "R",
+          "description": "What are they saying about you? typography",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 9,
+      "chapter": "footprint",
+      "topic": "Connect with professionals",
+      "visuals": [
+        {
+          "id": "S09-01",
+          "type": "R",
+          "description": "Network illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 10,
+      "chapter": "footprint",
+      "topic": "Helpful tips transition",
+      "visuals": [
+        {
+          "id": "S10-01",
+          "type": "R",
+          "description": "Lightbulb tips illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "chapter": "footprint",
+      "topic": "Search your name or email as a potential employer",
+      "visuals": [
+        {
+          "id": "S11-01",
+          "type": "R",
+          "description": "Google-yourself visual motif",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "chapter": "footprint",
+      "topic": "Differentiate personal and professional profiles",
+      "visuals": [
+        {
+          "id": "S12-01",
+          "type": "R",
+          "description": "Personal/professional split illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "chapter": "footprint",
+      "topic": "Control unwanted public information",
+      "visuals": [
+        {
+          "id": "S13-01",
+          "type": "R",
+          "description": "Privacy and lock illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "chapter": "footprint",
+      "topic": "Make professional information discoverable",
+      "visuals": [
+        {
+          "id": "S14-01",
+          "type": "R",
+          "description": "Recruiter examining profile illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "chapter": "footprint",
+      "topic": "Maintain online presence over time",
+      "visuals": [
+        {
+          "id": "S15-01",
+          "type": "R",
+          "description": "Take-your-time typography",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 16,
+      "chapter": "footprint",
+      "topic": "How? transition",
+      "visuals": [
+        {
+          "id": "S16-01",
+          "type": "R",
+          "description": "HOW lettering",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 17,
+      "chapter": "impression",
+      "topic": "Create a polished LinkedIn profile",
+      "visuals": [
+        {
+          "id": "S17-01",
+          "type": "O",
+          "description": "LinkedIn phone photograph (replace with approved logo or original UI)",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 18,
+      "chapter": "impression",
+      "topic": "LinkedIn purpose: jobs, relationships and learning",
+      "visuals": [
+        {
+          "id": "S18-01",
+          "type": "O",
+          "description": "LinkedIn wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 19,
+      "chapter": "impression",
+      "topic": "Visual LinkedIn example",
+      "visuals": [
+        {
+          "id": "S19-01",
+          "type": "P",
+          "description": "Laptop containing identifiable profile screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 20,
+      "chapter": "impression",
+      "topic": "Use a professional photo, example A",
+      "visuals": [
+        {
+          "id": "S20-01",
+          "type": "P",
+          "description": "Basketball action photograph",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S20-02",
+          "type": "R",
+          "description": "Red cross icon",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 21,
+      "chapter": "impression",
+      "topic": "Use a professional photo, example B",
+      "visuals": [
+        {
+          "id": "S21-01",
+          "type": "P",
+          "description": "Posed basketball portrait",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S21-02",
+          "type": "R",
+          "description": "Green check icon",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 22,
+      "chapter": "impression",
+      "topic": "Professional email guidance",
+      "visuals": [
+        {
+          "id": "S22-01",
+          "type": "P",
+          "description": "Example email addresses and photograph (recreate with example.com)",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 23,
+      "chapter": "impression",
+      "topic": "Show experience, skills and education",
+      "visuals": [
+        {
+          "id": "S23-01",
+          "type": "H",
+          "description": "LinkedIn All-Star completeness screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "chapter": "impression",
+      "topic": "Profile completeness illustration",
+      "visuals": [
+        {
+          "id": "S24-01",
+          "type": "P",
+          "description": "Third-party profile checklist graphic with identifiable profile",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 25,
+      "chapter": "impression",
+      "topic": "BE REALISTIC!!",
+      "visuals": [
+        {
+          "id": "S25-01",
+          "type": "R",
+          "description": "Reality versus LinkedIn cartoon",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S25-02",
+          "type": "R",
+          "description": "LinkedIn effect cartoon",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 26,
+      "chapter": "impression",
+      "topic": "Custom public profile URL",
+      "visuals": [
+        {
+          "id": "S26-01",
+          "type": "P",
+          "description": "Profile URL screenshot with identifiable account",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 27,
+      "chapter": "impression",
+      "topic": "Skills section example",
+      "visuals": [
+        {
+          "id": "S27-01",
+          "type": "P",
+          "description": "Identifiable skills screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 28,
+      "chapter": "impression",
+      "topic": "Skill assessment and skill display",
+      "visuals": [
+        {
+          "id": "S28-01",
+          "type": "H",
+          "description": "Historical skill assessments screen",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S28-02",
+          "type": "H",
+          "description": "Historical passed-assessment badge screen",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 29,
+      "chapter": "impression",
+      "topic": "Employer requirements / profile match examples",
+      "visuals": [
+        {
+          "id": "S29-01",
+          "type": "H",
+          "description": "Data engineer listing A",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S29-02",
+          "type": "H",
+          "description": "Data engineer listing B",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S29-03",
+          "type": "H",
+          "description": "Programme officer listing",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S29-04",
+          "type": "H",
+          "description": "Data analyst listing",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 30,
+      "chapter": "impression",
+      "topic": "Content and Posting",
+      "visuals": []
+    },
+    {
+      "slide": 31,
+      "chapter": "impression",
+      "topic": "Share genuine interests and personal stories",
+      "visuals": []
+    },
+    {
+      "slide": 32,
+      "chapter": "impression",
+      "topic": "Ask for recommendations or endorsements",
+      "visuals": [
+        {
+          "id": "S32-01",
+          "type": "P",
+          "description": "Endorsements screenshot containing names and portraits",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 33,
+      "chapter": "impression",
+      "topic": "Be respectful and give credit",
+      "visuals": [
+        {
+          "id": "S33-01",
+          "type": "R",
+          "description": "Ethics stamp",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 34,
+      "chapter": "impression",
+      "topic": "Human-created content visual",
+      "visuals": [
+        {
+          "id": "S34-01",
+          "type": "R",
+          "description": "100% human/no AI stamp (contextualize as authorship and disclosure)",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 35,
+      "chapter": "impression",
+      "topic": "Search for what employers want",
+      "visuals": [
+        {
+          "id": "S35-01",
+          "type": "R",
+          "description": "Skills illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 36,
+      "chapter": "impression",
+      "topic": "Examples of jobs in 2022",
+      "visuals": [
+        {
+          "id": "S36-01",
+          "type": "H",
+          "description": "Top Jobs 2022 infographic",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 37,
+      "chapter": "contribute",
+      "topic": "Contributing to online communities",
+      "visuals": [
+        {
+          "id": "S37-01",
+          "type": "R",
+          "description": "Community illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 38,
+      "chapter": "contribute",
+      "topic": "Stack Overflow introduction visual",
+      "visuals": [
+        {
+          "id": "S38-01",
+          "type": "O",
+          "description": "Stack Overflow wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 39,
+      "chapter": "contribute",
+      "topic": "What is Stack Overflow?",
+      "visuals": [
+        {
+          "id": "S39-01",
+          "type": "H",
+          "description": "Historical platform description and counts screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 40,
+      "chapter": "contribute",
+      "topic": "Better questions, answers, votes and meaningful comments",
+      "visuals": [
+        {
+          "id": "S40-01",
+          "type": "P",
+          "description": "Identifiable Stack Overflow profile screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 41,
+      "chapter": "contribute",
+      "topic": "Show Stack Overflow flair on a personal site",
+      "visuals": [
+        {
+          "id": "S41-01",
+          "type": "C",
+          "description": "Author's historical flair screenshot, permission and date check",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 42,
+      "chapter": "contribute",
+      "topic": "Kaggle career example",
+      "visuals": [
+        {
+          "id": "S42-01",
+          "type": "O",
+          "description": "Kaggle wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 43,
+      "chapter": "contribute",
+      "topic": "Open source definition and license",
+      "visuals": [
+        {
+          "id": "S43-01",
+          "type": "R",
+          "description": "Open-source typography",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 44,
+      "chapter": "contribute",
+      "topic": "GitHub introduction visual",
+      "visuals": [
+        {
+          "id": "S44-01",
+          "type": "O",
+          "description": "GitHub wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 45,
+      "chapter": "contribute",
+      "topic": "Learn, teach, share and build experience",
+      "visuals": [
+        {
+          "id": "S45-01",
+          "type": "P",
+          "description": "GitHub contribution history screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 46,
+      "chapter": "contribute",
+      "topic": "Reasons to contribute",
+      "visuals": []
+    },
+    {
+      "slide": 47,
+      "chapter": "contribute",
+      "topic": "Recurring objection: Yes, BUT…",
+      "visuals": [
+        {
+          "id": "S47-01",
+          "type": "R",
+          "description": "Same speech bubble as slide 3",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 48,
+      "chapter": "contribute",
+      "topic": "Beginner objection: Hello, I am new",
+      "visuals": [
+        {
+          "id": "S48-01",
+          "type": "R",
+          "description": "Megaphone beginner illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 49,
+      "chapter": "contribute",
+      "topic": "Beginner contribution ideas: docs, examples, translations, questions, typos",
+      "visuals": []
+    },
+    {
+      "slide": 50,
+      "chapter": "contribute",
+      "topic": "ABJAD website and GitHub repository case",
+      "visuals": [
+        {
+          "id": "S50-01",
+          "type": "P",
+          "description": "ABJAD mark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S50-02",
+          "type": "P",
+          "description": "Identifiable contributor photograph",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S50-03",
+          "type": "P",
+          "description": "Identifiable professional profile",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S50-04",
+          "type": "P",
+          "description": "Identifiable social post",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 51,
+      "chapter": "contribute",
+      "topic": "ABJAD interface example",
+      "visuals": [
+        {
+          "id": "S51-01",
+          "type": "P",
+          "description": "Browser screenshot of ABJAD editor",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 52,
+      "chapter": "contribute",
+      "topic": "HackerRank platform",
+      "visuals": [
+        {
+          "id": "S52-01",
+          "type": "O",
+          "description": "HackerRank wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 53,
+      "chapter": "contribute",
+      "topic": "SQL achievement example",
+      "visuals": [
+        {
+          "id": "S53-01",
+          "type": "H",
+          "description": "SQL five-star achievement badge",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 54,
+      "chapter": "contribute",
+      "topic": "Technical Writing transition",
+      "visuals": [
+        {
+          "id": "S54-01",
+          "type": "R",
+          "description": "Technical writing photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 55,
+      "chapter": "learning",
+      "topic": "Why write articles? Learning, opportunities and possible payment",
+      "visuals": [
+        {
+          "id": "S55-01",
+          "type": "R",
+          "description": "Writing illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 56,
+      "chapter": "learning",
+      "topic": "Surprise/really? transition",
+      "visuals": [
+        {
+          "id": "S56-01",
+          "type": "R",
+          "description": "Copyrighted character meme, replace with original reaction",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 57,
+      "chapter": "learning",
+      "topic": "Blogs that pay for writing (CommunityWriterPrograms)",
+      "visuals": [
+        {
+          "id": "S57-01",
+          "type": "R",
+          "description": "Money-reaction photo, avoid implying guaranteed income",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 58,
+      "chapter": "learning",
+      "topic": "Publishing platforms",
+      "visuals": [
+        {
+          "id": "S58-01",
+          "type": "O",
+          "description": "Medium wordmark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S58-02",
+          "type": "O",
+          "description": "Blogger wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 59,
+      "chapter": "learning",
+      "topic": "Follow publication guidelines and beginner writing guide",
+      "visuals": [
+        {
+          "id": "S59-01",
+          "type": "R",
+          "description": "Follow the guidelines photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 60,
+      "chapter": "learning",
+      "topic": "Earn professional certificates",
+      "visuals": [
+        {
+          "id": "S60-01",
+          "type": "R",
+          "description": "Certificate and trophy illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 61,
+      "chapter": "learning",
+      "topic": "Microsoft certifications",
+      "visuals": [
+        {
+          "id": "S61-01",
+          "type": "H",
+          "description": "Historical Microsoft level badge set",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S61-02",
+          "type": "H",
+          "description": "Historical certification catalog",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 62,
+      "chapter": "learning",
+      "topic": "TensorFlow Developer Certificate example",
+      "visuals": [
+        {
+          "id": "S62-01",
+          "type": "H",
+          "description": "TensorFlow certificate graphic, historical until program verified",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 63,
+      "chapter": "learning",
+      "topic": "Cost objection",
+      "visuals": [
+        {
+          "id": "S63-01",
+          "type": "R",
+          "description": "Empty-wallet reaction photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 64,
+      "chapter": "learning",
+      "topic": "Free professional database certifications (FreeDevCertifications)",
+      "visuals": [
+        {
+          "id": "S64-01",
+          "type": "R",
+          "description": "OMG reaction graphic",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 65,
+      "chapter": "learning",
+      "topic": "MongoDB certification examples",
+      "visuals": [
+        {
+          "id": "S65-01",
+          "type": "H",
+          "description": "Developer associate badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S65-02",
+          "type": "H",
+          "description": "DBA associate badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S65-03",
+          "type": "O",
+          "description": "MongoDB wordmark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S65-04",
+          "type": "H",
+          "description": "Certified professional finder screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 66,
+      "chapter": "learning",
+      "topic": "Database certification badge examples",
+      "visuals": [
+        {
+          "id": "S66-01",
+          "type": "H",
+          "description": "Redis developer badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-02",
+          "type": "H",
+          "description": "Developer associate badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-03",
+          "type": "H",
+          "description": "Administrator associate badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-04",
+          "type": "H",
+          "description": "ArangoDB badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-05",
+          "type": "H",
+          "description": "Neo4j graph data science badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-06",
+          "type": "H",
+          "description": "Neo4j 4.0 badge",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S66-07",
+          "type": "H",
+          "description": "Neo4j professional developer badge",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 67,
+      "chapter": "learning",
+      "topic": "Occasional free vouchers",
+      "visuals": [
+        {
+          "id": "S67-01",
+          "type": "H",
+          "description": "March 2021 Microsoft Ignite voucher collage",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 68,
+      "chapter": "learning",
+      "topic": "Oracle cloud free certification campaign",
+      "visuals": [
+        {
+          "id": "S68-01",
+          "type": "H",
+          "description": "Historical Oracle free-certification advertisement",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 69,
+      "chapter": "learning",
+      "topic": "Complete on-demand courses and specializations",
+      "visuals": [
+        {
+          "id": "S69-01",
+          "type": "R",
+          "description": "Online courses laptop photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 70,
+      "chapter": "learning",
+      "topic": "Online education providers",
+      "visuals": [
+        {
+          "id": "S70-01",
+          "type": "R",
+          "description": "Universities-on-laptop illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 71,
+      "chapter": "learning",
+      "topic": "Google professional certificates",
+      "visuals": [
+        {
+          "id": "S71-01",
+          "type": "O",
+          "description": "Google wordmark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S71-02",
+          "type": "O",
+          "description": "Coursera wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 72,
+      "chapter": "learning",
+      "topic": "IBM professional certificates",
+      "visuals": [
+        {
+          "id": "S72-01",
+          "type": "O",
+          "description": "Coursera wordmark, repeat",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S72-02",
+          "type": "O",
+          "description": "IBM wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 73,
+      "chapter": "learning",
+      "topic": "DeepLearning.AI specializations and certificates",
+      "visuals": [
+        {
+          "id": "S73-01",
+          "type": "O",
+          "description": "Coursera wordmark, repeat",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S73-02",
+          "type": "O",
+          "description": "DeepLearning.AI wordmark",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S73-03",
+          "type": "O",
+          "description": "Stanford Online wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 74,
+      "chapter": "learning",
+      "topic": "Udacity, DataCamp, CognitiveClass.ai, Udemy examples",
+      "visuals": [
+        {
+          "id": "S74-01",
+          "type": "O",
+          "description": "Multi-provider logo collage, replace with individual approved marks",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 75,
+      "chapter": "opportunities",
+      "topic": "Search for scholarships",
+      "visuals": [
+        {
+          "id": "S75-01",
+          "type": "R",
+          "description": "Scholarship application photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 76,
+      "chapter": "opportunities",
+      "topic": "Course enrollment example",
+      "visuals": [
+        {
+          "id": "S76-01",
+          "type": "H",
+          "description": "Coursera machine learning specialization screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 77,
+      "chapter": "opportunities",
+      "topic": "Udacity scholarship example",
+      "visuals": [
+        {
+          "id": "S77-01",
+          "type": "H",
+          "description": "Historical scholarship campaign screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 78,
+      "chapter": "opportunities",
+      "topic": "edX scholarship example",
+      "visuals": [
+        {
+          "id": "S78-01",
+          "type": "H",
+          "description": "Historical Macquarie scholarship screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 79,
+      "chapter": "opportunities",
+      "topic": "Local community scholarships",
+      "visuals": [
+        {
+          "id": "S79-01",
+          "type": "H",
+          "description": "Standalone Beirut AI logo",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S79-02",
+          "type": "H",
+          "description": "Meta Developer Circles Beirut group banner",
+          "status": "Pending approval"
+        },
+        {
+          "id": "S79-03",
+          "type": "H",
+          "description": "AWS User Group Beirut graphic",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 80,
+      "chapter": "opportunities",
+      "topic": "Beirut AI Community Aid Program",
+      "visuals": [
+        {
+          "id": "S80-01",
+          "type": "H",
+          "description": "Historical community-aid banner",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 81,
+      "chapter": "opportunities",
+      "topic": "Beirut AI Bootcamp / ZAKA",
+      "visuals": [
+        {
+          "id": "S81-01",
+          "type": "H",
+          "description": "Historical bootcamp banner",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 82,
+      "chapter": "opportunities",
+      "topic": "Add volunteering experience",
+      "visuals": [
+        {
+          "id": "S82-01",
+          "type": "R",
+          "description": "Volunteering photograph",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 83,
+      "chapter": "opportunities",
+      "topic": "Beirut AI volunteering listings",
+      "visuals": [
+        {
+          "id": "S83-01",
+          "type": "H",
+          "description": "Historical recruitment screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 84,
+      "chapter": "opportunities",
+      "topic": "Start freelancing",
+      "visuals": [
+        {
+          "id": "S84-01",
+          "type": "O",
+          "description": "Upwork wordmark",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 85,
+      "chapter": "opportunities",
+      "topic": "Freelance listings example",
+      "visuals": [
+        {
+          "id": "S85-01",
+          "type": "H",
+          "description": "Historical job-listings screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 86,
+      "chapter": "website",
+      "topic": "Build a personal website",
+      "visuals": [
+        {
+          "id": "S86-01",
+          "type": "P",
+          "description": "Identifiable personal website screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 87,
+      "chapter": "website",
+      "topic": "Personal website example A",
+      "visuals": [
+        {
+          "id": "S87-01",
+          "type": "P",
+          "description": "Identifiable personal site screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 88,
+      "chapter": "website",
+      "topic": "Personal website example B",
+      "visuals": [
+        {
+          "id": "S88-01",
+          "type": "P",
+          "description": "Identifiable coding blog screenshot",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 89,
+      "chapter": "website",
+      "topic": "Update online profiles regularly",
+      "visuals": [
+        {
+          "id": "S89-01",
+          "type": "R",
+          "description": "Update personal information UI illustration",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 90,
+      "chapter": "website",
+      "topic": "Return to Google-yourself exercise",
+      "visuals": [
+        {
+          "id": "S90-01",
+          "type": "R",
+          "description": "Same Google-yourself visual as slide 11",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 91,
+      "chapter": "website",
+      "topic": "Questions / closing",
+      "visuals": [
+        {
+          "id": "S91-01",
+          "type": "R",
+          "description": "Notebook planning photo",
+          "status": "Pending approval"
+        }
+      ]
+    },
+    {
+      "slide": 92,
+      "chapter": "website",
+      "topic": "References for original presentation",
+      "visuals": []
+    }
+  ]
+}

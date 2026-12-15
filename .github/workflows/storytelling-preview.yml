@@ -1,0 +1,46 @@
+name: Storytelling preview
+on:
+  push:
+    branches: [storytelling-v2]
+    paths:
+      - 'journey-v2/**'
+      - 'index.html'
+      - 'assets/**'
+      - 'tests/storytelling-preview.mjs'
+      - '.github/workflows/storytelling-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ProfileCompass-v2-beta2-preview
+          path: |
+            journey-v2/index.html
+            journey-v2/README.md
+            journey-v2/visual-manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ProfileCompass-v2-beta2-full-website
+          path: |
+            index.html
+            assets/
+            journey-v2/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 >/tmp/storytelling-preview.log 2>&1 &
+          node tests/storytelling-preview.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: storytelling-browser-review
+          path: preview-results/
