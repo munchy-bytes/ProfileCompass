@@ -478,3 +478,24 @@ html[data-theme=dark] #view.story-page .practice-good{--practice-color:#b3ebc6;-
 #view.story-page .objection .objection-project-link:hover{background:#d5f5ec;color:#123c3a;border-color:#d5f5ec}
 @media(max-width:850px){#view.story-page .objection-with-project{grid-template-columns:minmax(100px,145px) minmax(0,1fr)}#view.story-page .objection-with-project .objection-project-link{grid-column:2;justify-self:start}#view.story-page .finish-with-reminder{grid-template-columns:110px minmax(0,1fr)}#view.story-page .finish-with-reminder>.btn{grid-column:2;justify-self:start}}
 @media(max-width:620px){#view.story-page .lecture-lesson-inline,#view.story-page .lecture-satire-grid{grid-template-columns:1fr}#view.story-page .guidance-heading-illustrated{grid-template-columns:auto minmax(0,1fr)}#view.story-page .guidance-tips-art{grid-column:1/-1;width:min(100%,230px);justify-self:center}#view.story-page .objection-with-project{grid-template-columns:1fr}#view.story-page .objection-with-project .objection-project-link{grid-column:1;justify-self:stretch}#view.story-page .finish-with-reminder{grid-template-columns:1fr}#view.story-page .journey-reminder-art{justify-self:center;width:115px}#view.story-page .finish-with-reminder>.btn{grid-column:1;justify-self:stretch}}
+
+/* A restrained editorial spread: full-resolution cartoons in balanced print-like frames. */
+#view.story-page .lecture-satire{position:relative;isolation:isolate;overflow:hidden;margin:28px 0 32px;padding:clamp(16px,3vw,30px);gap:clamp(16px,2.7vw,24px);border-radius:20px;border:1px solid var(--line);background:linear-gradient(132deg,var(--accentbg) 0%,var(--paper) 52%,var(--tone-blue-bg) 100%)}
+#view.story-page .lecture-satire::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),var(--tone-blue),var(--tone-amber));z-index:-1}
+#view.story-page .lecture-satire-copy{display:flex;align-items:flex-start;gap:13px;max-width:80ch}
+#view.story-page .satire-heading-mark{display:grid;place-items:center;width:46px;height:46px;flex:0 0 46px;border:1px solid var(--line);border-radius:13px;background:var(--paper);color:var(--accent)}
+#view.story-page .satire-heading-mark svg{width:25px;height:25px}
+#view.story-page .lecture-satire-copy h3{font-size:clamp(1.25rem,2.8vw,1.8rem);line-height:1.25;letter-spacing:-.025em;margin:0 0 6px}
+#view.story-page .lecture-satire-copy p{font-size:.9rem;line-height:1.6;margin:0}
+#view.story-page .lecture-satire-grid{max-width:none;gap:clamp(12px,2.6vw,24px);align-items:stretch}
+#view.story-page .lecture-satire-grid .satire-print{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:1/1.12;padding:clamp(8px,1.4vw,14px);border-radius:13px;background:#fff;border:1px solid var(--line);box-shadow:0 7px 20px #143b4014}
+#view.story-page .lecture-satire-grid .satire-print img{width:100%;height:100%;object-fit:contain;max-height:none;display:block}
+#view.story-page .satire-enlarge{position:absolute;right:9px;bottom:9px;display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#fff;color:#24575b;box-shadow:0 1px 7px #143b4022;border:1px solid #d4e4e2}
+#view.story-page .satire-enlarge svg{width:15px;height:15px}
+#view.story-page .lecture-satire-grid .satire-print:hover{border-color:var(--accent)}
+#view.story-page .satire-takeaway{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent)}
+#view.story-page .satire-takeaway>span{display:grid;place-items:center;width:30px;height:30px;flex:none;color:var(--accent);background:var(--accentbg);border-radius:8px}
+#view.story-page .satire-takeaway svg{width:18px;height:18px}
+#view.story-page .satire-takeaway strong{display:block;font-size:.9rem;color:var(--accent);margin:0 0 4px}
+#view.story-page .satire-takeaway p{font-size:.84rem;line-height:1.55;color:var(--muted);margin:0}
+@media(max-width:620px){#view.story-page .lecture-satire-grid{grid-template-columns:1fr}#view.story-page .lecture-satire-grid .satire-print{aspect-ratio:auto;min-height:0;padding:9px}#view.story-page .lecture-satire-grid .satire-print img{height:auto;max-height:540px}#view.story-page .satire-heading-mark{width:36px;height:36px;flex-basis:36px}#view.story-page .satire-heading-mark svg{width:21px;height:21px}#view.story-page .lecture-satire-copy{gap:10px}}
