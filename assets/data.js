@@ -515,7 +515,7 @@ export const resources = [
   },
   {
     "group": "Munchy Bytes",
-    "title": "Free Dev Certifications",
+    "title": "Free Dev. Certifications",
     "url": "https://munchy-bytes.github.io/FreeDevCertifications/",
     "desc": "Find free professional certifications and time-limited offers.",
     "status": "Community project"

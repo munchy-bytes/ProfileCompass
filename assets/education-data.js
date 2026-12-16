@@ -419,7 +419,7 @@ export const education = {
       "sourceStatus": "Source located"
     },
     {
-      "name": "Free Dev Certifications",
+      "name": "Free Dev. Certifications",
       "category": "Munchy Bytes projects",
       "url": "https://munchy-bytes.github.io/FreeDevCertifications/",
       "description": "Find free professional certifications and time-limited offers.",
