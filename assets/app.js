@@ -1,6 +1,6 @@
 import {syncChecklist,updateCheck} from './checklist.js';
 import {storyRoute,renderStory,updateStory,attachStory} from './story.js?v=100-editorial';
-import {memorialCard} from './memorial.js?v=101-tribute';
+import {memorialCard} from './memorial.js?v=102-cofounder';
 import {workspacePage,workspaceRoutes,attachWorkspace} from './workspace.js?v=100-return-nav';
 import {directoryPage,educationPage,handbookExtras,tutorialLinks,attachEducation} from './education.js?v=100-editorial';
 import {bindProviderLogos,providerLogo} from './provider.js?v=100-color';
