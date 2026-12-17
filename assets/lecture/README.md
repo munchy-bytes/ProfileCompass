@@ -1,6 +1,6 @@
 # Lecture visual sources
 
-Selected images extracted from the supplied COMP414 Extras - Building your online profile presentation and encoded as high-quality WebP files (quality 92) at their original embedded resolution, with no resizing or AI upscaling. These are the actual source images, not generated substitutes. Source slide numbers appear in their filenames; slide 11 also appeared on slide 90. The two basketball photos are examples of image context, not endorsements. Original third-party photographer/illustrator credits and redistribution permissions have not been independently established. Review rights before public promotion. The complete source deck, private profiles and historical personal screenshots are not published.
+Selected images extracted from the supplied COMP414 Extras - Building your online profile presentation and encoded as high-quality WebP files (quality 92) at their original embedded resolution, with no resizing or AI upscaling. These are the actual source images, not generated substitutes. Source slide numbers appear in their filenames; slide 11 also appeared on slide 90. The two basketball photos are examples of image context, not endorsements. Original third-party photographer/illustrator credits and redistribution permissions have not been independently established. Review rights before public promotion. The complete source deck is now made available on the About page at the author’s request. Chapter examples continue to use fictional adaptations of historical screenshots.
 
 - slide-11.webp — Google: Go Search Yourself, with a magnifying glass (1280×640, 37260 bytes, Git blob 8945123bf696c60499fd2b24d4d8dacd5f00ccee).
 - slide-12.webp — A person balancing professional and personal identities (1024×717, 29472 bytes, Git blob aa52e30db647c398edb744e134bc5a5c4269a32d).
@@ -13,3 +13,11 @@ Selected images extracted from the supplied COMP414 Extras - Building your onlin
 The website presents the original photographs unchanged inside themed comparison cards. Other selected raster illustrations retain their original image content, with themed visual stages. Historical profile-completeness/contact, contribution activity and scholarship screenshots are adapted as fictional, responsive HTML examples. Source notes are recorded in the visual manifest rather than displayed below illustrations.
 
 Six additional user-supplied presentation illustrations (Helpful Tips, Take Your Time, HOW?, Reality vs LinkedIn, LinkedIn Effect, and University Learning) were encoded as native-dimension WebP at quality 92. No resizing or cropping was performed. See the visual manifest for dimensions and checksums. Original third-party ownership and redistribution permissions have not been independently established.
+
+## Original classroom materials
+
+- `comp414-building-your-online-profile.pdf` — the complete 92-slide COMP414 lecture supplied by Hadi Fadlallah, published unchanged with his permission. Historical examples and links may no longer be current.
+- `comp414-lecture-cover.webp` — rendered first page of the supplied PDF, used as its preview.
+- `comp414-classroom-whiteboard.webp` — original photograph supplied by the lecturer, unchanged.
+
+The author authorized the addition of these classroom materials to Profile Compass; third-party content within the lecture is not covered by the repository’s software license and rights have not been independently verified.
