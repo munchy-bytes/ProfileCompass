@@ -494,8 +494,8 @@ export const resources = [
   },
   {
     "group": "Lebanon · communities",
-    "title": "ZAKA Ambassadors Program",
-    "url": "https://platform.zaka.ai/programs/6ac49ddf6e781da9a14a9e41",
+    "title": "ZAKA Ambassador Network",
+    "url": "https://zaka.ai/ambassadors-network/",
     "desc": "AI education, community activities and ambassador opportunities. Check current application terms.",
     "status": "Official program"
   },

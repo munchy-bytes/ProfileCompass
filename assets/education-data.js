@@ -342,15 +342,15 @@ export const education = {
       "sourceStatus": "Source located"
     },
     {
-      "name": "ZAKA Ambassadors Program",
+      "name": "ZAKA Ambassador Network",
       "category": "Ambassadors & leadership",
-      "url": "https://platform.zaka.ai/programs/6ac49ddf6e781da9a14a9e41",
-      "description": "Official program title located; program details and current intake require confirmation.",
-      "audience": "Students, AI",
+      "url": "https://zaka.ai/ambassadors-network/",
+      "description": "Students, graduates and early-career professionals can apply to organize AI workshops, webinars and meetups. Check current application terms with ZAKA.",
+      "audience": "Students, graduates, early-career professionals",
       "logo": "zaka.ai",
       "reviewed": null,
-      "sourceChecked": "2026-12-15",
-      "sourceStatus": "Manual review needed"
+      "sourceChecked": "2026-12-17",
+      "sourceStatus": "Source located"
     },
     {
       "name": "Semicolon Security",
