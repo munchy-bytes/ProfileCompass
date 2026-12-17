@@ -10,7 +10,14 @@ try{
 for(const size of [{width:1440,height:900},{width:768,height:1024},{width:390,height:844},{width:320,height:740}]){
  const context=await browser.newContext({viewport:size,colorScheme:'light'});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'#classic');await page.locator('h1').waitFor();
- assert.equal(await page.locator('.top nav a').count(),3);assert.equal(await page.locator('.hero a.btn').count(),1);assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);assert.equal(await page.locator('.memorial-card .memorial-links a').count(),4);assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
+ assert.equal(await page.locator('.top nav a').count(),3);assert.equal(await page.locator('.hero a.btn').count(),1);assert.equal(await page.locator('.memorial-card').count(),1);assert.match(await page.locator('.memorial-card').innerText(),/Ahmad Traboulsi/);
+ const profiles=page.locator('.memorial-card .memorial-links a');
+ assert.equal(await profiles.count(),6);
+ for(const provider of ['LinkedIn','ResearchGate','Google Scholar','ORCID','GitHub','Stack Overflow']){
+   assert.equal(await profiles.filter({hasText:provider}).count(),1);
+ }
+ assert.equal(await page.locator('.memorial-card .memorial-story-button').getAttribute('href'),'/memorial.html');
+ assert.equal(await page.locator('#memorial-tribute').evaluate(x=>x.open),false);
  await page.evaluate(()=>localStorage.setItem('profile-compass-v1',JSON.stringify({version:1,stage:'final',field:'data',answers:{'footprint-1':2}})));await page.reload();
  for(const route of ['classic','start','journey?module=footprint','quick?module=footprint','learn','handbook','lab','resources','workspace','builder','evidence','roadmap','graduation','achievements','development-report','report','pathways','pathways?github','pathways?research','templates','benefits','classroom','recruiter','prompts','examples','quiz','challenges','tutorials','mistakes','disciplines','about']){
   await page.goto(base+'#'+route);await page.locator('h1').waitFor();await page.waitForTimeout(100);
