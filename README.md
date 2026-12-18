@@ -1,5 +1,7 @@
 # Profile Compass
 
+For shared website changes or new initiatives, use the [Munchy Bytes community hub](https://github.com/munchy-bytes/munchy-bytes.github.io). Keep project-specific reports in this repository.
+
 **Your journey goes beyond the degree.** A free, self-paced professional online presence companion for university students, recent graduates and early-career professionals, from Munchy Bytes.
 
 Inspired by Hadi Fadlallah's COMP414 classroom presentation, *How to build your online profile?* (92 slides). The original 92-slide PDF and a photograph of a session whiteboard are available on the [About page](https://munchy-bytes.github.io/ProfileCompass/#about) with the author's permission. The material is adapted and extended with new guidance.
