@@ -168,9 +168,9 @@ html[data-motion-effective="on"] .memorial-nav>svg{transform-origin:50% 78%;anim
 /* Original classroom resources on the About page. */
 .classroom-origins{padding:clamp(16px,3vw,26px)}
 .classroom-origins>p{max-width:75ch;margin-bottom:18px}
-.classroom-origins-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.classroom-origins-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .classroom-resource{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
-.classroom-resource-media{display:grid;place-items:center;aspect-ratio:16/10;overflow:hidden;background:var(--track);border-bottom:1px solid var(--line);text-decoration:none}
+.classroom-resource-media{display:grid;grid-template-rows:minmax(0,1fr);place-items:center;aspect-ratio:16/10;overflow:hidden;background:var(--track);border-bottom:1px solid var(--line);text-decoration:none}
 .classroom-resource-media img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
 .classroom-resource-media:focus-visible{outline-offset:-4px}
 .classroom-whiteboard img{height:100%;width:100%;object-fit:contain}
@@ -179,4 +179,35 @@ html[data-motion-effective="on"] .memorial-nav>svg{transform-origin:50% 78%;anim
 .classroom-resource-body p{margin:0}
 .classroom-resource-body .classroom-meta{font-size:.82rem;font-weight:600}
 .classroom-actions{margin-top:auto;padding-top:12px}
-@media(max-width:700px){.classroom-origins-grid{grid-template-columns:1fr}.classroom-resource-media{aspect-ratio:16/11}}
+@media(max-width:920px){.classroom-origins-grid{grid-template-columns:1fr}.classroom-resource{display:grid;grid-template-columns:36% 1fr}.classroom-resource-media{aspect-ratio:auto;position:relative}.classroom-resource-media img{position:absolute;inset:0}}
+@media(max-width:640px){.classroom-resource{display:flex}.classroom-resource-media img{position:static}.classroom-resource-media{aspect-ratio:16/11}}
+
+/* Chapter 1 recruiter guide */
+.interview-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+#view.story-page .interview-head p{margin:0;color:var(--muted)}
+.interview-board{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.interview-line{display:grid;grid-template-columns:29fr 46fr 25fr;gap:20px;padding:18px 22px;align-items:center}
+.interview-labels,.interview-note{background:var(--accentbg);color:var(--accent)}
+.interview-labels{font-size:.92rem;font-weight:750;padding-block:13px}
+.interview-item+.interview-item{border-top:1px solid var(--line)}
+#view.story-page .interview-item h3,.interview-note{display:flex;align-items:center;gap:12px;margin:0}
+.interview-item h3 svg,.interview-note svg{width:40px;height:40px;flex:none;border-radius:12px;padding:8px;background:var(--accentbg);color:var(--accent)}
+.interview-item:nth-child(3n) h3 svg{color:var(--blue);background:var(--blue-bg)}
+.interview-item:nth-child(3n+1) h3 svg{color:var(--amber);background:var(--amber-bg)}
+.interview-item:nth-child(3n+2) h3 svg{color:var(--violet);background:var(--violet-bg)}
+.interview-links{display:flex;flex-wrap:wrap;gap:7px 14px}
+#view.story-page .interview-links a{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:650;min-height:32px;color:var(--ink);text-decoration:none}
+#view.story-page .interview-links a:hover{text-decoration:underline}
+.interview-links img,.interview-links svg{width:24px;height:24px;flex:none;padding:3px;border-radius:6px}
+.interview-links img{background:white}
+.interview-note{padding:18px 22px;color:var(--ink)}
+.interview-note strong{display:block;font-size:1.08rem}
+@media(max-width:860px){
+ .interview-labels{display:none}
+ .interview-line.interview-item{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px}
+ .interview-note{padding:16px;align-items:flex-start}
+}
+@media(prefers-reduced-motion:no-preference){
+ html[data-motion-effective="on"] .interview-item h3 svg{transition:transform .2s ease}
+ html[data-motion-effective="on"] .interview-item:is(:hover,:focus-within) h3 svg{transform:translateY(-2px) rotate(-5deg)}
+}
